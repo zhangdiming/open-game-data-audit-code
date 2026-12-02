@@ -1,0 +1,32 @@
+{
+  "version": "observable-boundaries-v1",
+  "date": "2026-10-22",
+  "task": "Predict the released per-question binary correctness labels under explicit observable event prefixes; no claim that all checkpoints are post-assessment, that labels represent first attempts, or that accuracy measures learning gain.",
+  "data_version": 1,
+  "train_sha256": "5113cf1ca93336e1e829d1e0fb97f5a86f60f4a001e36765347a850f95fd5257",
+  "labels_sha256": "9d2f9cc549a47e7a841eff22159b00feb97190653dcd98cbb51b70f40b6d738b",
+  "cohort": "All released sessions starting at level 0, with no decreasing or duplicate index, no decreasing level, consistent level_group, observed levels 4/12/22, and exactly one corresponding checkpoint at each level. Eligibility is a retrospective full-session restriction, not an online inclusion rule.",
+  "contexts": {
+    "C1": "Cumulative recorded prefix strictly before the first event at the assessment level (4/12/22). Boundary event payload excluded.",
+    "C0": "Cumulative recorded prefix through the first matching checkpoint, inclusive. This is an observable checkpoint context, not a universal after-assessment context or a reproduction of the competition API.",
+    "C2": "Entire released session; diagnostic context unavailable for earlier online predictions. May equal C0 for final-stage sessions."
+  },
+  "question_stages": [4,4,4,12,12,12,12,12,12,12,12,12,12,22,22,22,22,22],
+  "split": {"algorithm": "Sort session IDs by SHA256(str(seed) + ':' + session_id); first floor(0.6*N) train, next floor(0.2*N) validation, remainder test", "seed": 20261022, "train_fraction": 0.6, "validation_fraction": 0.2},
+  "feature_policy": "Cumulative numeric statistics only. Fixed event and name vocabularies from label-free audit. No raw text, categorical ID values, target labels, session_id, final length, or future-derived timing normalizers as model inputs. No elapsed_time sorting. Every feature is an observable prefix statistic; no claim that recorded clock maxima or hover sums are true learning/reading time.",
+  "models": {
+    "B0": {"type": "Per-question Bernoulli prior", "smoothing": "(positive_training_labels+1)/(training_sessions+2)"},
+    "B1": {"type": "Per-question logistic regression on progression features", "preprocess": "log1p all nonnegative features, then StandardScaler fit on training only", "C": 1.0, "solver": "lbfgs", "max_iter": 2000, "tol": 0.0001},
+    "B2": {"type": "Per-question logistic regression on full behavior features", "preprocess": "same as B1", "C": 1.0, "solver": "lbfgs", "max_iter": 2000, "tol": 0.0001},
+    "B3": {"type": "Per-question LightGBM on full behavior features", "boosting_type": "gbdt", "objective": "binary", "n_estimators": 500, "learning_rate": 0.03, "num_leaves": 15, "max_depth": -1, "min_child_samples": 100, "subsample": 0.8, "subsample_freq": 1, "colsample_bytree": 0.9, "reg_alpha": 0.0, "reg_lambda": 1.0, "n_jobs": 8, "deterministic": true, "force_col_wise": true, "verbosity": -1, "metric": "None", "device_type": "cpu"}
+  },
+  "B3_early_stopping": {"metric": "validation Brier score", "rounds": 50, "min_delta": 0.0, "refit_train_plus_validation": false},
+  "stochastic_seeds": [20261022,20261023,20261024],
+  "matrix": [["C0","B1"],["C0","B2"],["C0","B3"],["C1","B1"],["C1","B2"],["C1","B3"],["C2","B3"],["C0","B3_no_time"],["C1","B3_no_time"]],
+  "time_ablation": "Remove all clock_* and hover_* numeric columns from B3; retain event-type counts, including hover events. Same fixed configurations and stopping rule.",
+  "primary_metric": "Per-question Brier score, then equal-weight mean across 18 questions; mean of per-seed scores, not the score of an ensemble",
+  "auxiliary_metrics": ["per-question AUROC, equal-weight question macro mean", "per-question binary log loss, equal-weight question macro mean"],
+  "paired_contrasts": ["C1_B3 minus C0_B3", "C1_B2 minus C0_B2", "C1_B1 minus C0_B1", "C0_B3 minus C2_B3", "C0_B2 minus C0_B1", "C1_B2 minus C1_B1", "C0_B3_no_time minus C0_B3", "C1_B3_no_time minus C1_B3", "C0_B1 minus PRIOR_B0", "C1_B1 minus PRIOR_B0"],
+  "bootstrap": {"unit": "session; keep all questions, contexts, and matched seed losses together", "replicates": 2000, "seed": 20261025, "interval": "percentile 95%; descriptive pointwise intervals, no simultaneous coverage or hypothesis-test claims"},
+  "interpretation_limits": ["Session split cannot establish student independence.", "Complete-label, order-consistent cohort does not represent dropouts or all classroom players.", "Exact source version per session and released label generation are unavailable; pre-level boundary has historical source support but is not individually verified answer time.", "Difference between separately trained contexts is not the causal value of future events.", "Fixed self-implemented baselines do not reproduce any named competition solution or establish state of the art."]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-24",
+  "purpose": "Check whether the distributed Kaggle Jo Wilder level-group windows contain information recorded after the questions they are used to predict, and re-score the published level-group pipeline [Jeon et al. 2023] with a pre-question truncation",
+  "status_at_creation": "Fixed before the full-data pass. Only the first 1 MiB of train.csv (6 sessions) had been inspected; it showed the chapter-1 checkpoint as the last level-group 0-4 row, 30.8 s after the cutscene click in the first session. No full-data statistic, model fit, or score had been computed for this audit. The 2026-10-22 controlled-audit features are reused only as an equality check for the distributed window.",
+  "data": {
+    "dataset": "Kaggle julesking/tla-lab-jo-wilder-dataset version 1 (The Learning Agency Lab, CC BY 4.0), derived from the 2023 Predict Student Performance from Game Play competition",
+    "train_sha256": "5113cf1ca93336e1e829d1e0fb97f5a86f60f4a001e36765347a850f95fd5257",
+    "labels_sha256": "9d2f9cc549a47e7a841eff22159b00feb97190653dcd98cbb51b70f40b6d738b",
+    "sessions": 23562,
+    "events": 26296946,
+    "reference_features": "build/controlled-audit/features.npz, sha256 012ccfba1be229ddbabfc2ee08510c962b00c903699bd0c642344bff57e287b8"
+  },
+  "question_groups": {"0-4": [1, 2, 3], "5-12": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "13-22": [14, 15, 16, 17, 18]},
+  "windows": {
+    "distributed": "All released rows of the level_group, as distributed and as used by the published pipeline",
+    "pre_checkpoint": "Rows of the level_group whose index is lower than the lowest index of a checkpoint event in that level_group; if the level_group has no checkpoint event, all rows"
+  },
+  "structural_measures": [
+    "Per level_group: share of sessions with at least one checkpoint, its fqid, number of checkpoint rows, and whether the lowest-index checkpoint is the highest-index row",
+    "Checkpoint gap: elapsed_time of the lowest-index checkpoint minus elapsed_time of the preceding row by index (ms); median and IQR per level_group",
+    "Boundary gap: elapsed_time of the first row of the next level_group minus elapsed_time of the last row of the current level_group (ms); median and IQR",
+    "Rank AUROC of the negative log checkpoint gap for each question's correctness, and Spearman correlation of the gap with the number of correct answers in the group (descriptive, no fitting)"
+  ],
+  "features": {
+    "jeon11": ["room_coor_y_mean", "room_coor_x_mean", "screen_coor_x_mean", "elapsed_time_sum", "screen_coor_y_mean", "level_mean", "music_max", "name_nunique", "room_fqid_nunique", "event_name_nunique", "fqid_count"],
+    "jeon11_duration": "jeon11 plus window duration, max elapsed_time minus min elapsed_time over the window rows",
+    "computation": "Accumulator class of source/build_controlled_features.py; distributed-window jeon11 must equal the controlled-audit stage features exactly",
+    "model_input": "question_number followed by the window features; one model per level_group shared across its questions"
+  },
+  "models": {
+    "random_forest": {"role": "published-pipeline model, primary", "params": {"n_estimators": 100, "criterion": "gini", "max_depth": null, "min_samples_split": 2, "min_samples_leaf": 1, "max_features": "sqrt", "bootstrap": true, "random_state": 42, "n_jobs": 32}},
+    "lightgbm": {"role": "secondary, manuscript configuration", "params": {"n_estimators": 300, "learning_rate": 0.03, "num_leaves": 15, "max_depth": -1, "min_child_samples": 30, "subsample": 1.0, "colsample_bytree": 1.0, "reg_alpha": 0.0, "reg_lambda": 0.0, "random_state": 42, "n_jobs": 8, "deterministic": true, "force_col_wise": true, "verbosity": -1}},
+    "preprocessing": "Train-fold median imputation with keep_empty_features; no scaling, selection, or tuning",
+    "prior": "Per-question training-fold prevalence with Laplace smoothing (positive+1)/(n+2)"
+  },
+  "folds": "KFold(n_splits=5, shuffle=True, random_state=42) over sessions sorted by numeric session_id, expanded to each session's question rows; identical folds for all cells",
+  "metrics": {
+    "primary": "Level group 0-4, random forest, jeon11: equal-question mean Brier over q1-q3, contrast pre_checkpoint minus distributed (positive means the distributed window scores better)",
+    "secondary": ["Same contrast for jeon11_duration and for LightGBM", "Gain over prior (prior Brier minus model Brier) for each window and the ratio distributed gain / pre_checkpoint gain", "Per-question AUROC"],
+    "negative_controls": "The same truncation and contrasts for level groups 5-12 (q4-q13) and 13-22 (q14-q18), where source code places the checkpoint before the question"
+  },
+  "uncertainty": {"method": "2000 session bootstrap replicates of the frozen out-of-fold predictions, all cells resampled jointly", "seed": 20261024, "interval": "pointwise percentile 95%", "scope": "Conditional on fitted folds; excludes refitting variability"},
+  "limits": [
+    "The Kaggle test API stream is not available; statements concern the distributed training table.",
+    "Quiz rows are absent from the distributed table, so the checkpoint gap is an inferred interval, not observed question events.",
+    "A score contrast measures sensitivity of this pipeline to the window, not a causal effect of the leak on any published leaderboard."
+  ]
+}

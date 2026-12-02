@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-10-24T15:23:07.694196+00:00",
+  "status": "Post-hoc amendment declared after the version-field audit and before any branch-filtered Aqualab output was computed",
+  "trigger": "The version-field audit maps 9 May evaluation segments from 3 sessions to app_branch develop; June and August evaluation cohorts map to no named non-production branch",
+  "trigger_evidence_sha256": {
+    "build/version-fields/version-evidence.json": "e0f66d8262cda1556489903bfdd9bdcdf7bfd29d0713c64e29d0a6a702c9e7a4"
+  },
+  "months": [
+    "202605",
+    "202606",
+    "202608"
+  ],
+  "rule": "Exclude from the evaluation cohort every session with at least one exported event whose app_branch is neither 'production' nor empty. The empty branch is retained because it is logged before the player profile sets the branch and co-occurs with production within sessions.",
+  "unresolved_sensitivity": "Report sessions whose events carry only the empty branch and recompute the comparison with them also excluded; this is descriptive and does not replace the primary rule.",
+  "scope": "Filter applied after the frozen exact-row deduplication pipeline. Frozen outputs under exact/, strict/ and transfer-validation/ are not rewritten. Prior-observation history for the June and August overlap rule is unchanged: non-production sessions remain prior observations of their session and save identifiers. Record-level core replays and native validator comparisons cover all records and are unaffected.",
+  "expected": "June and August evaluation cohorts unchanged; verify by recomputation.",
+  "metrics": [
+    "evaluation sessions and segments before and after exclusion",
+    "old, restored and combined cohort counts and rates as in comparison-<month>.json",
+    "session-bootstrap percentile95 restored-minus-old rates, 2000 draws, seed 20261029, recomputed on the filtered cohorts",
+    "semantic evaluation-scope counts used by Figure 4(b)",
+    "June and August split-excluded sessions whose exclusion depends only on a prior non-production session (diagnostic)"
+  ],
+  "self_check": "With an empty exclusion set the implementation must reproduce comparison-<month>.json, audit evaluation counts and semantic evaluation counts exactly before the rule is applied.",
+  "outputs": "build/dedup-validation/production-branch/<month>.json; existing files are never overwritten"
+}

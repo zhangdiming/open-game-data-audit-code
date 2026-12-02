@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "purpose": "Compare what generic workflows detect when each starts from the inputs it normally has, against defects already established by the source-grounded audit",
+  "design": "Retrospective comparison on releases whose defects are already known to the protocol author; workflow configurations and the documentation rule are fixed here before any workflow runs on a reference release and before the release documentation for W5 is read. Not a blind study and not an estimate of the audit's own misses.",
+  "reference_defects": {
+    "R1": {"release": "Jo Wilder 2024-02 checkpoint windows", "units": 20608, "reference": "pre_outcome_timing violated in build/transfer-validation/jowilder/202402/contract-records.jsonl (6,438 units, all level 4)"},
+    "R2": {"release": "Jo Wilder 2024-02", "reference": "target_agreement violated in the same records (247 units)"},
+    "R3": {"release": "Aqualab 2026-06", "reference": "whole-row duplicates; exact-row deduplication restores 2,427 segments and raises the evaluated first-rejection rate by 1.12 percentage points (build/dedup-validation/comparison-202606.json)"},
+    "R4": {"release": "Lakeland 2026-01", "reference": "selection and first-placement flags differ in 3,624 of 79,914 resolved segments; 1,900 of 2,764 first-invalid segments later record a valid placement (build/third-game/202601)"},
+    "R5": {"release": "Kaggle Jo Wilder derived table", "reference": "level group 0-4 ends at the level-4 checkpoint that follows the question (build/kaggle-window-audit/results.json)"}
+  },
+  "development_releases": {"jowilder": "2024-01", "aqualab": "2026-05", "lakeland": "2025-08"},
+  "workflows": {
+    "W1": {"name": "Schema inference and validation", "tool": "Pandera infer_schema on the development table, lazy validation of the reference table", "tables": ["Jo Wilder checkpoint model table", "Aqualab raw events", "Lakeland unit model table"], "alert": "any schema error"},
+    "W2": {"name": "Point-in-time availability", "tool": "existing availability configuration of protocol-audit-increment.json", "rerun": false},
+    "W3a": {"name": "Single-feature predictive-power screening", "tool": "scikit-learn roc_auc_score per feature and target, folded as max(AUC, 1-AUC)", "tables": ["Jo Wilder checkpoint model table (development and reference)", "Kaggle derived group statistics (a40)", "Lakeland unit model table"], "thresholds": {"primary": 0.8, "sensitivity": [0.7, 0.9]}, "alert": "a feature-target pair at or above the threshold"},
+    "W3b": {"name": "Deepchecks tabular suites", "tool": "deepchecks 0.19.1 data_integrity on the reference table and train_test_validation with the development table as train, default conditions", "tables": ["Jo Wilder checkpoint model table", "Aqualab raw events (duplicate check)", "Lakeland unit model table"], "alert": "any failed default condition"},
+    "W4": {"name": "Static notebook leakage analysis", "tool": "malusamayo/leakage-analysis (Yang et al., ASE 2022), default settings", "input": "source/build_controlled_features.py and source/audit_kaggle_windows.py", "time_box": "If the toolchain (Souffle, customized pyright, Python 3.8) cannot be built within one working session, record not run with the failure"},
+    "W5": {"name": "Documentation-only event semantics", "inputs": "README shipped inside each release archive, the Kaggle dataset description in cache/dataset-metadata.json, and the public OGD export documentation; no game source",
+           "keywords": ["answer", "question", "quiz", "feedback", "correct", "incorrect", "wrong", "response", "respond", "submit", "score", "success", "fail", "result", "assess"],
+           "matching": "Case-insensitive match of a keyword at the start of a word in a documented event name, field name or description; every match is listed and used without manual removal",
+           "rule_timing": "Flag a prediction unit when its feature window contains an event of a matched type, or with a matched field, at or after the first event of the target's documented level group or task",
+           "rule_agreement": "Within a unit, when two or more matched outcome fields are observed, flag the unit if their binary values disagree",
+           "rule_duplicates": "None: documentation is not used to find duplicates"},
+    "W6": {"name": "Source-grounded audit", "rerun": false, "results": "existing frozen results"}
+  },
+  "metrics": {
+    "per_defect": "detected, partially detected (a necessary condition is flagged but not the defect), not detected, or not applicable; with the alert that localizes it",
+    "unit_level": "For unit-level outputs on R1, R2 and R4: recall and precision against the reference units; negatives are reference-supported units of the same release",
+    "nonreference_alerts": "Every alert not matching a reference defect is adjudicated against the inspected source as a real issue missed by the audit, benign, or undetermined"
+  },
+  "controls": ["No change to frozen core, adapters, source maps or earlier results", "No threshold or keyword change after workflows run", "Report all alerts and all not-run workflows with reasons", "Model tables are the saved feature tables already used by the audit; no new features"],
+  "claims_excluded": ["Superiority of the audit over every possible user-written check", "The audit's own false negatives", "Human effort", "Performance of workflows configured by independent users"]
+}

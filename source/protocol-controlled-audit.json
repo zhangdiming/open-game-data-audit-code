@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-22",
+  "purpose": "Source-driven 2x2 controlled reimplementation of target-to-log mapping and evaluation-unit choice",
+  "status_at_creation": "Fixed before feature extraction and model fitting; exploratory follow-up after v1 results were seen",
+  "upstream_commit": "fd73362418bf008e758855a0b18be413b1215a27",
+  "reference_mapping_commit": "c957a108629139923c5a876fe7079089e64d3dcb",
+  "data": {
+    "train_sha256": "5113cf1ca93336e1e829d1e0fb97f5a86f60f4a001e36765347a850f95fd5257",
+    "labels_sha256": "9d2f9cc549a47e7a841eff22159b00feb97190653dcd98cbb51b70f40b6d738b",
+    "sessions": 23562,
+    "labels": 424116,
+    "cohort": "All released sessions, all18 labels, no v1 sequence exclusions",
+    "row_order": "Numeric session_id ascending then question number 1..18; same order in all four cells",
+    "feature_window": "All released events in the selected level_group, not a cumulative prefix and not an established pre-answer boundary"
+  },
+  "mappings": {
+    "upstream": [0,0,0,0,0,1,1,1,1,1,1,1,1,2,2,2,2,2],
+    "reference": [0,0,0,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2]
+  },
+  "level_groups": ["0-4", "5-12", "13-22"],
+  "features": ["question_number", "room_coor_y_mean", "room_coor_x_mean", "screen_coor_x_mean", "elapsed_time_sum", "screen_coor_y_mean", "level_mean", "music_max", "name_nunique", "room_fqid_nunique", "event_name_nunique", "fqid_count"],
+  "preprocessing": "Train-fold median imputation, retain empty columns, no scaling, no selection. No session_id input. Categorical uniques and count exclude empty CSV values. Numeric sums use float64.",
+  "folds": {"n_splits": 5, "shuffle": true, "random_state": 42, "row": "KFold over canonical question rows", "session": "KFold over sorted unique sessions, expand each session fold to all18 question rows"},
+  "model": {"class": "sklearn.ensemble.RandomForestClassifier", "params": {"n_estimators": 100, "criterion": "gini", "max_depth": null, "min_samples_split": 2, "min_samples_leaf": 1, "min_weight_fraction_leaf": 0.0, "max_features": "sqrt", "max_leaf_nodes": null, "min_impurity_decrease": 0.0, "bootstrap": true, "oob_score": false, "n_jobs": 8, "random_state": 42, "verbose": 0, "warm_start": false, "class_weight": null, "ccp_alpha": 0.0, "max_samples": null, "monotonic_cst": null}},
+  "prior_baseline": "Per-question training-fold prevalence with Laplace smoothing (positive+1)/(n+2); evaluated once per split scheme",
+  "metrics": {"primary": "Brier, equal mean over18 questions", "secondary": ["pooled positive-class binary F1", "pooled two-class macro F1", "accuracy", "per-question AUROC"], "classification": "positive probability >0.5, matching sklearn binary argmax tie to class0", "aggregation": "Pooled complete out-of-fold predictions; also retain per-fold metrics, never average F1 across folds as the primary summary"},
+  "contrasts": ["reference minus upstream at each split", "session minus row at each mapping", "difference of mapping effects between split schemes"],
+  "question_subsets": {"all": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18], "changed_mapping": [4,5], "unchanged_mapping": [1,2,3,6,7,8,9,10,11,12,13,14,15,16,17,18]},
+  "uncertainty": {"method": "2000 paired session bootstrap replicates of frozen OOF Brier differences", "seed": 20261026, "interval": "pointwise percentile95", "scope": "Descriptive uncertainty conditional on fitted folds; does not include retraining/fold-choice uncertainty or establish independent confirmation"},
+  "limits": ["Not a reproduction of the publication table: data-version equality and original preprocessing branch are unresolved.", "Uses all18 questions and canonical row ordering, unlike the ambiguous q1..14 path in upstream.", "A split contrast compares different evaluation tasks, not a causal effect or a guaranteed amount of inflation.", "Changing a shared model's mapping can affect predictions on unchanged questions.", "No hyperparameter, threshold, model or cohort selection based on this run; v1 evidence remains frozen."]
+}

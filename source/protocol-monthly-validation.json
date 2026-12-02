@@ -1,0 +1,49 @@
+{
+  "created_on": "2026-10-23",
+  "status_at_creation": "Specified before reading another month's event/answer records or fitting its models; October2024 audit findings already known",
+  "selection": {
+    "rule": "Latest month before October2024 with at least 1000 sessions in the already cached official monthly-usage metadata",
+    "selected_month": "202409",
+    "metadata_sessions": 1741,
+    "discovery_month": "202410",
+    "fallback": "Report inaccessible or incompatible release; do not replace based on outcome. Inspect its exact extractor revision before replay."
+  },
+  "replication": {
+    "fixed_reference": "Exact QuestionAnswers state transitions used in source/build_target_contract.py, subject to source-version compatibility check",
+    "feedback_rule": "Exact historical success/failure command IDs in the existing target-audit question_rules",
+    "first_and_all": true,
+    "primary": "First official saved-answer candidate acceptance versus explicit feedback, per question and overall",
+    "companion": "Last nonempty same-question click since previous official append, at the same official append endpoint",
+    "report": ["Exact official-list replay", "Coverage and missingness", "q10/q16 and other-question disagreements", "Both disagreement directions", "Companion residual disagreement and missing clicks", "Session-ID overlap between releases"]
+  },
+  "operational_feedback_task": {
+    "target": "Whether the first recorded explicit feedback command for this OGD question is a success command",
+    "event_filter": "CUSTOM.11 or CUSTOM.20 with cur_cmd_type=1 and an exact question-specific success/failure command ID",
+    "not_claimed": "True first submitted attempt, learning gain, Kaggle correctness labels, or student-disjoint generalization",
+    "prefix_trigger": "First recorded type-2 mapped question command in CUSTOM.11 or CUSTOM.20; exclude that event",
+    "checkpoint": "First corresponding chapter checkpoint, inclusive",
+    "eligibility": "Observed first feedback, prefix trigger strictly before first feedback, and an observed corresponding checkpoint; retain all ineligible reasons separately. Both feature windows use the same eligible session-question rows.",
+    "missing": "No inferred zeros; rows without observed feedback have no binary target",
+    "branch": "No complete-18-question requirement; use actually observed OGD question IDs and preserve branch state from existing logic"
+  },
+  "prediction_experiment": {
+    "training_month": "202409",
+    "test_month": "202410",
+    "overlap": "Remove any test session IDs present in training and report count; person identity unavailable",
+    "interpretation": "Fixed exploratory chronological transfer; October2024 labels and audit outcomes already inspected, so not a blind final test",
+    "features": ["Question identity, one-hot for linear model", "Cumulative counts of CUSTOM.0 through CUSTOM.30 plus other events", "Total recorded event count", "Number of observed distinct levels", "Last observed numeric level"],
+    "feature_transform": "Apply log1p to event counts and distinct-level count; no transformation to last numeric level. Linear model standardizes numeric features using training data only.",
+    "windows": ["pre-command prefix", "chapter checkpoint inclusive"],
+    "baselines": {
+      "question_prior": {"smoothing": "Beta(1,1): (training positives+1)/(training rows+2) per question"},
+      "logistic_regression": {"C": 1.0, "solver": "lbfgs", "max_iter": 2000, "class_weight": null},
+      "lightgbm": {"n_estimators": 300, "learning_rate": 0.03, "num_leaves": 15, "max_depth": -1, "min_child_samples": 30, "subsample": 1.0, "colsample_bytree": 1.0, "reg_alpha": 0.0, "reg_lambda": 0.0, "random_state": 42, "n_jobs": 8, "deterministic": true, "force_col_wise": true}
+    },
+    "tuning": "None; no early stopping, feature selection, threshold selection, or parameter search",
+    "primary_metric": "Equal-question average Brier; also pooled Brier, log loss and per-question ROC AUC (undefined for single-class test questions)",
+    "uncertainty": "2000 session-paired bootstrap samples of fixed test predictions, seed 20261023; conditional on fitted models, pointwise intervals",
+    "contrasts": ["pre-command versus checkpoint for each fitted model", "pre-command model versus question prior"],
+    "checkpoint_limit": "Checkpoint may occur after feedback; report label availability per question group. Its performance is an information-window audit, not pre-answer deployable prediction.",
+    "execution_gate": "Require exact official-list replay on both months, unambiguous feedback-command mapping, complete feature snapshots and disjoint train/test session IDs. If a gate fails, repair implementation or report the affected experiment as unexecuted."
+  }
+}

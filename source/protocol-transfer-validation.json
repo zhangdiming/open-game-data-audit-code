@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-10-23",
+  "status": "design_only_not_executed; final core/adapter/source hashes must be fixed before held-out outcomes are inspected",
+  "scope": "Transfer of task specification and executable audit rules; cross-release replication and cross-game adapter reuse, not transfer of trained prediction weights",
+  "claims": {
+    "C1": "A source-linked task contract can distinguish supported, violated, unknown and inapplicable target/timing/eligibility requirements.",
+    "C2": "One frozen audit core can evaluate a second game through declared event and task mappings without new game-specific branches in the core.",
+    "C3": "On unseen release blocks, the contract identifies which score comparisons refer to the same target, population and available information; score improvement is not a required outcome."
+  },
+  "contract_fields": [
+    "unit: session or verified persistent identifier, task and episode identity",
+    "target: exact observed outcome rule, source witnesses, resolution event and allowed interpretation",
+    "prediction_boundary: observable trigger, event inclusion policy and observation-order relation",
+    "feature_support: source observations and availability positions, including delayed payloads",
+    "eligibility: prefix-observable branch state, missingness and observation/censoring states",
+    "versions: raw release, log schema, game source evidence and extractor revision",
+    "comparison: split unit, evaluation cohort, weighting, metric and preprocessing fit scope"
+  ],
+  "implementation_boundary": {
+    "core": ["provenance availability checks", "prefix versus suffix invariance for features and online eligibility", "declared target-source agreement checks", "missingness/branch and cohort accounting", "version coverage", "split and metric comparability", "witness generation"],
+    "adapter": ["field parsing", "documented event-role mapping", "task/episode identities and linkage", "source-backed branch and outcome state transitions", "version mapping"],
+    "constraints": "No game names or question IDs in the core. Adapters normalize records and cite source rules; they cannot supply final audit verdicts or call a game-specific copy of the audit logic.",
+    "result_states": ["supported", "violated", "unknown", "not_applicable"],
+    "unknown_rule": "Missing deployment provenance or unresolvable event order remains unknown; no unconditional leak-free or semantic-correctness guarantee.",
+    "freeze_sequence": ["Build core from existing Jo Wilder development evidence", "Record core hash before inspecting second-game outcome records", "Develop each adapter only on source documentation and designated development records", "Fix adapter, target, exclusions, features and statistics hashes before held-out data", "Run held-out evaluation once; preserve failures and classify any later repair as post-test development"]
+  },
+  "metadata_selection": {
+    "jowilder": {
+      "rule": "Latest consecutive pair in cached usage index with both months >=1000 sessions, excluding already analyzed September/October2024; selected using metadata only",
+      "development_month": "202401",
+      "heldout_month": "202402",
+      "metadata_sessions": {"202401": 5501, "202402": 5158},
+      "extractor_short_revisions": {"202401": "df72162", "202402": "e74c4cb"},
+      "interpretation": "Unseen historical-release validation with January-to-February prediction; not future deployment validation relative to the September/October discovery data",
+      "target": "First recorded exact success/failure feedback per OGD question, subject to version-specific source verification",
+      "training": "Fit on January only; no fitting or tuning on February",
+      "overlap": "Exclude units sharing session IDs with any previously inspected development dataset, and exclude held-out session IDs present in January; report counts and remaining unknown person identity"
+    },
+    "aqualab": {
+      "rule": "Prioritize accessible raw-release metadata and documented episode/outcome events; select latest consecutive months with both metadata counts >=1000",
+      "development_month": "202605",
+      "heldout_month": "202606",
+      "metadata_sessions": {"202605": 5194, "202606": 2424},
+      "extractor_short_revisions": {"202605": "0cf0d57", "202606": "0cf0d57"},
+      "candidate_episode": "Argumentation episode opened by begin_argument, keyed by session, job and episode ordinal; linking and closure rules require verification against the selected source version",
+      "candidate_target": "Which is first recorded within that episode: fact_rejected or complete_argument. Rejection=0 and completion=1 only after event semantics and linkage are verified; neither event means unresolved, not failure.",
+      "candidate_prediction_boundary": "Before begin_argument, excluding its payload from predictive features",
+      "censoring": "leave_argument, next episode, job switch or session end without a target event terminates observation with a separately reported unresolved state; exact closure rules must be source-verified before freeze",
+      "grouping": "Use a verified persistent save identifier for split and bootstrap if available and reliable; otherwise session grouping with explicit limitation. A save identifier is not assumed to identify a student.",
+      "validation_role": "Cross-game audit transfer, not identical labels, pooled accuracy, or zero-shot transfer of Jo Wilder models",
+      "prediction": "Optional only if target linkage and data support are established; not required to establish core reuse. Any model is fitted within this game under a separately frozen task protocol."
+    },
+    "availability_limit": "Official APIs returned file entries; raw ZIP content, usable sample sizes and exact source compatibility remain unverified. Metadata counts are not eligible prediction counts.",
+    "fallback": "No search for a month yielding a desired effect. Record inaccessible or incompatible releases. A replacement requires a recorded metadata/source-based amendment before its outcomes are read."
+  },
+  "validation": {
+    "cohorts": "Construct all units at an observable prediction trigger first; preserve prefix eligibility separately from later observed labels. Report outcome-observed subset and common-window subset separately; do not describe complete-case scores as all-player performance.",
+    "comparators": [
+      "Generic hygiene checks using the same splits, metric and schema/type checks, without game lifecycle or target-source semantics",
+      "Fixed boundary-only audit using the same verified adapter mapping, without target-agreement and eligibility checks",
+      "Full frozen contract core with the same inputs and evidence access"
+    ],
+    "comparator_scope": "Controlled rule ablations and generic references, not claimed reproductions of pyKT or other published tools. The full method must show useful semantic findings beyond ordinary split checks.",
+    "reference_audit": "For each held-out release, sample up to 200 units from disjoint verdict strata: 80 with any violation, 80 supported-only units, 40 unknown and no violation. Sample without replacement, seed 20261026; audit all if a stratum is smaller, without reallocating quotas. Record stratum population counts and selection probabilities. Inspect raw traces and fixed source evidence independently of checker verdict logic; unresolved reference cases remain unresolved. This is not a two-reviewer study unless two reviewers actually annotate.",
+    "reference_metrics": ["per-stratum supported, contradicted and unresolved verdict counts", "source-confirmed alert precision with uncertainty", "missed violations among audited non-alerts", "sampling-weighted population estimates only when reference labels and inclusion probabilities support them", "unknown and unresolved coverage on all units"],
+    "controlled_cases": "Use a bounded set derived from observed failure mechanisms: late suffix appended to features, delayed observations, missing outcome recoded as zero, wrong task mapping and known safe controls. Synthetic mutations check implementation sensitivity/specificity only; they do not establish natural error prevalence.",
+    "transfer_metrics": ["core hash unchanged", "new core branches and changed checks", "adapter code and source rules added", "observed development effort without invented person-hours", "applicable-rule coverage and unknown rate", "natural findings confirmed from source and traces"],
+    "sufficiency": "A successful refactor, zero injected-case errors or removal of all unresolved units is insufficient by itself. Report natural reference cases, correct supported decisions and failure/unknown coverage together."
+  },
+  "jowilder_prediction_replication": {
+    "configuration_reference": "source/protocol-monthly-validation.json and source/protocol-boundary-stability.json",
+    "models": ["Beta(1,1) question prior", "logistic regression C=1, lbfgs, max_iter=2000", "LightGBM 300 trees, learning_rate=0.03, num_leaves=15, min_child_samples=30, seed=42"],
+    "windows": ["strict pre-command prefix", "first chapter checkpoint inclusive", "capped checkpoint: min(checkpoint+1, trigger)"],
+    "features": "Preserve the previously verified 19 question indicators and 35 numeric features, transformations and training-only scaling if source-version compatibility holds; no outcome-driven redesign",
+    "main_effect": "Equal-question Brier(capped LightGBM) minus Brier(original checkpoint LightGBM), using the same eligible rows and fixed question set with reported missing questions",
+    "secondary": ["pre-command logistic regression minus reestimated prior", "pre-command LightGBM minus reestimated prior", "per-question coverage, outcome frequency and chapter-level effects"],
+    "question_support": "Freeze question namespace before test. A test question with no records is not silently removed and renormalized in the primary 19-question metric: report the primary as not fully estimable, with clearly labeled supported-question secondary summaries. Single-class Brier remains defined; AUC is undefined.",
+    "uncertainty": "Reuse paired session bootstrap: 100 training draws, 20 test draws per training draw; seeds 20261027 and 20261028. Refit preprocessing and priors. Report fixed-fit and joint uncertainty separately, only 100 distinct training resamples, pointwise 95% intervals for secondary comparisons.",
+    "decision": "No required rank reversal or positive effect. If the interval spans zero, mark the predictive effect as inconclusive in this release, without treating that as failure of a correctly verified timing rule."
+  },
+  "completion_conditions": [
+    "One explicit central claim and contract field schema with evidence dependencies",
+    "All planned raw/source versions and core/adapter hashes recorded before held-out outcomes",
+    "Historical Jo Wilder replication with coverage, source-version and overlap accounting",
+    "Aqualab evaluation of a frozen core with adapter-only changes, or an explicit documented failed transfer",
+    "Source-referenced natural audit cases and reported unresolved coverage",
+    "Claims narrowed to observed transfer scope; no learning-gain, true-first-attempt or universal cross-game guarantee"
+  ]
+}

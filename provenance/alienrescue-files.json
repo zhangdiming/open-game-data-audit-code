@@ -1,0 +1,22 @@
+{
+  "Consoles.csv": {
+    "url": "https://data.mendeley.com/public-files/datasets/mkcc46knth/files/0c3332d4-1649-4cf5-ba75-05dc4fadfaaa/file_downloaded",
+    "bytes": 502584,
+    "sha256": "0fe3ecb65bc791e12959a5ccbb39cb57c2fe3f634b099da77e3b79343eb1ffce"
+  },
+  "Duration_Charateristics.csv": {
+    "url": "https://data.mendeley.com/public-files/datasets/mkcc46knth/files/3444c2cf-b126-4cbf-b035-12b7b0808739/file_downloaded",
+    "bytes": 13048,
+    "sha256": "1b35fa9b3cf60411df59e3a96025b5ab669832764224fd356e58636baeca1497"
+  },
+  "Gates.csv": {
+    "url": "https://data.mendeley.com/public-files/datasets/mkcc46knth/files/41724405-2b6f-4c4d-8d54-1852abffd3b1/file_downloaded",
+    "bytes": 410861,
+    "sha256": "d139932ecdc7a2766c3db58051fce0bf2d56918144bc721c38bfeb6e885241b6"
+  },
+  "Log_Raw.csv": {
+    "url": "https://data.mendeley.com/public-files/datasets/mkcc46knth/files/bb1962d8-b044-4dc8-bf1c-3fa1cce65432/file_downloaded",
+    "bytes": 8731755,
+    "sha256": "174d5299b1d165a78cc99d6285d7942a2d8b6ee2f458705df815284c87a3ae5c"
+  }
+}

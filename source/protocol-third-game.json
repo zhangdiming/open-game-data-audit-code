@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "game": "LAKELAND",
+  "selection_reason": "Public environmental systems simulation with a source repository and documented purchase-selection versus placement events; a different interaction mechanism from narrative questions and argumentation. Selected from public documentation before raw outcomes are inspected.",
+  "release_selection": {
+    "latest_allowed_month": "202609",
+    "minimum_publisher_sessions": 500,
+    "maximum_archive_bytes": 268435456,
+    "confirmation": "Latest complete published month satisfying metadata-only session and archive-size criteria",
+    "development": "Latest earlier complete published month satisfying the same criteria",
+    "no_outcome_selection": true
+  },
+  "stages": ["Retrieve release metadata and historical source", "Define target and adapter from source and development release", "Freeze core, source, adapter, independent replay and inputs before opening confirmation outcomes", "Run complete eligible confirmation archive", "Verify observations, report all outcomes and update draft"],
+  "core": "source/transfer_audit_core.py",
+  "core_sha256": "020fee69f37d9a2d33289dd313f50305ddd33b10ef431a3dd8ef536626cb0400",
+  "implementation_scope": "Author-executed third-game transfer case with separate replay code; not an independent participant study",
+  "target_scope": "Operational recorded game behavior; no learning gains or competence truth",
+  "comparison": "Hold raw observations and validation engine fixed when comparing configured constraints. Separate source-derived reconstruction from native constraint execution. An author-configured no-source ablation is not an independently authored generic workflow.",
+  "pending_participant_study": "Independent authoring time, error rate and protocol-versus-unstructured workflow advantage require independent participants and are not measured in this execution",
+  "required_outputs": ["Release and source hashes", "Task contract", "All eligibility exclusions and unresolved targets", "Frozen-core state coverage", "Independent replay agreement", "Source-conditioned counterexamples if any", "Implementation changes and machine runtime, explicitly not human effort"],
+  "stopping_rule": "Report selected confirmation release regardless of direction. If no eligible release or no defensible target exists, record that result; do not replace the game based on observed audit outcomes."
+}

@@ -1,0 +1,1955 @@
+[
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-202401-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/JOWILDER/JOWILDER_20240101_to_20240131_df72162_events.zip",
+    "bytes": 145822748,
+    "sha256": "ae6c313cb9b84180d249c569b1342eeff90beddeda5b571a95cb3cb9be78372d"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-202401-session-features.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/JOWILDER/JOWILDER_20240101_to_20240131_df72162_session-features.zip",
+    "bytes": 9842455,
+    "sha256": "f63f56da39c9982e0dbba21f3ae1e0263c07b9d36490dcaac599b756a2d28a3e"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-202402-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/JOWILDER/JOWILDER_20240201_to_20240229_e74c4cb_events.zip",
+    "bytes": 134591016,
+    "sha256": "0cd219605f82b81ca1ad7717f2a82ac2f068cc19d985ae6bc8ec9157cebfe2d8"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-202402-session-features.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/JOWILDER/JOWILDER_20240201_to_20240229_e74c4cb_session-features.zip",
+    "bytes": 8221867,
+    "sha256": "49a250eec54f29d99fb3aa11f0d79432c5eb8d3ae347a602131c224cebb3a9ba"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-b4d2be9-chap1-wildcard.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/jowilder/b4d2be9cdf111969e6b193e5525a7a37a0544ff1/assets/data/levels/tunic/scenes/capitol_0/rooms/hall/wildcards/chap1_finale.meta",
+    "bytes": 21204,
+    "sha256": "89a1ed705deda8138614032428d3104dbfdfcf660fda2e02f7b7914490717873"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-b4d2be9-chap2-teddy-wildcard.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/jowilder/b4d2be9cdf111969e6b193e5525a7a37a0544ff1/assets/data/levels/tunic/scenes/capitol_1/rooms/hall/wildcards/chap2_teddy_finale.meta",
+    "bytes": 20416,
+    "sha256": "3616e91cb831cc80d43449b8f0269ce194b3a2c5949525141d526506ae8625e0"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-b4d2be9-chap2-wildcard.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/jowilder/b4d2be9cdf111969e6b193e5525a7a37a0544ff1/assets/data/levels/tunic/scenes/capitol_1/rooms/hall/wildcards/chap2_finale.meta",
+    "bytes": 20990,
+    "sha256": "80c7b68a042bdaedc6b53c56f8e0e4f9aa879313a659e76b0a60afeaaefc8ad7"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/jowilder-b4d2be9-chap4-wildcard.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/jowilder/b4d2be9cdf111969e6b193e5525a7a37a0544ff1/assets/data/levels/tunic/scenes/capitol_2/rooms/hall/wildcards/chap4_finale.meta",
+    "bytes": 20605,
+    "sha256": "340632bc095d056fa2b4874c65332d940fda4ecad3152a545189bec57938ae4e"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-Enumerators-0be246f.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/0be246f8859b3d29c861bd70381bbe1997c776ab/src/ogd/games/JOWILDER/Jowilder_Enumerators.py",
+    "bytes": 16451,
+    "sha256": "1f8d0bfc4969ac4709b81ee9f5f06a7c1ca7642af1ee1c0a6363bef2aca21c38"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-Enumerators-df72162.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/df7216229eca0df1d1a6497f7e870a76318c7ca1/games/JOWILDER/Jowilder_Enumerators.py",
+    "bytes": 16451,
+    "sha256": "1f8d0bfc4969ac4709b81ee9f5f06a7c1ca7642af1ee1c0a6363bef2aca21c38"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-Enumerators-e74c4cb.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/e74c4cb59eec51c3c8ebd14040dc44b4a3a549db/games/JOWILDER/Jowilder_Enumerators.py",
+    "bytes": 16451,
+    "sha256": "1f8d0bfc4969ac4709b81ee9f5f06a7c1ca7642af1ee1c0a6363bef2aca21c38"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-Event-df72162.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/df7216229eca0df1d1a6497f7e870a76318c7ca1/schemas/Event.py",
+    "bytes": 13380,
+    "sha256": "4dc949e0ddf95737c7bc62ddb9cc49e896dbc893ce36bcf1002e6585faa47c95"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-PerCountFeature-0be246f.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/0be246f8859b3d29c861bd70381bbe1997c776ab/src/ogd/core/generators/extractors/PerCountFeature.py",
+    "bytes": 1586,
+    "sha256": "a138994057e0c7c740661b7e481bfa9178a68d4052f050f2725a70065a753137"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-PerCountFeature-df72162.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/df7216229eca0df1d1a6497f7e870a76318c7ca1/extractors/features/PerCountFeature.py",
+    "bytes": 1556,
+    "sha256": "4c24803af11240c35eee928c2a2591a5efcefe26677447a5b8cdda591df01277"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-PerCountFeature-e74c4cb.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/e74c4cb59eec51c3c8ebd14040dc44b4a3a549db/extractors/features/PerCountFeature.py",
+    "bytes": 1556,
+    "sha256": "4c24803af11240c35eee928c2a2591a5efcefe26677447a5b8cdda591df01277"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-QuestionAnswers-0be246f.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/0be246f8859b3d29c861bd70381bbe1997c776ab/src/ogd/games/JOWILDER/features/QuestionAnswers.py",
+    "bytes": 3220,
+    "sha256": "11d065a35b822fad0bab1878a8b7a29f523792bd311cd2d98d73f4b152aa6002"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-QuestionAnswers-df72162.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/df7216229eca0df1d1a6497f7e870a76318c7ca1/games/JOWILDER/features/QuestionAnswers.py",
+    "bytes": 3184,
+    "sha256": "e4372333ed4977a3d466eb2d5257570f6d839ec192970c8a67d63ea69aa798ba"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/ogd-QuestionAnswers-e74c4cb.py",
+    "url": "https://raw.githubusercontent.com/opengamedata/ogd-core/e74c4cb59eec51c3c8ebd14040dc44b4a3a549db/games/JOWILDER/features/QuestionAnswers.py",
+    "bytes": 3184,
+    "sha256": "e4372333ed4977a3d466eb2d5257570f6d839ec192970c8a67d63ea69aa798ba"
+  },
+  {
+    "game": "jowilder",
+    "path": "cache/train_labels.csv",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/julesking/tla-lab-jo-wilder-dataset/train_labels.csv?datasetVersionNumber=1",
+    "bytes": 9966745,
+    "sha256": "9d2f9cc549a47e7a841eff22159b00feb97190653dcd98cbb51b70f40b6d738b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/aqualab-202605-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/AQUALAB/AQUALAB_20260501_to_20260531_0cf0d57_events.zip",
+    "bytes": 63161151,
+    "sha256": "f9beab87c72dd228963997497226bc75712e1c2cacaa77f4ee3a380a8b5abef8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/aqualab-202606-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/AQUALAB/AQUALAB_20260601_to_20260630_0cf0d57_events.zip",
+    "bytes": 45765208,
+    "sha256": "90261053e9915eb24f334aa1ee30c4b765b7a07f47b3f74a35991fdffbf05fb0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/aqualab-202608-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/AQUALAB/AQUALAB_20260801_to_20260831_0cf0d57_events.zip",
+    "bytes": 15532788,
+    "sha256": "54e751f8fd936076048b296e57b1c028be4c9dece3238f9a9e87fcf3e7065cee"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-AnalyticsService-7f48528.cs",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Analytics/AnalyticsService.cs",
+    "bytes": 48468,
+    "sha256": "cc8d24b060ff965676cce6e9a987884a607cc6e68af23b5f13c22f63604700da"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-ArgumentationService-7f48528.cs",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Argumentation/Code/ArgumentationService.cs",
+    "bytes": 24036,
+    "sha256": "c1ee1508070cba87e9c8dcc706ffa25a3b9194de1808a15aa0f773a6f41410a8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-readme-7f48528.md",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/README.md",
+    "bytes": 35558,
+    "sha256": "90480343c8b0f6837770c0ab79efdb371a3f61bb606f257b63c8f06b1512e0c8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/Editor/JobScriptTemplate.template.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/Editor/JobScriptTemplate.template.leaf",
+    "bytes": 1109,
+    "sha256": "a74afb099d81b45d8154db9a7393a69a3298f6b94a432dbe1f11158b8f95e5f1"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/Resources/Headers/Common.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/Resources/Headers/Common.leaf",
+    "bytes": 460,
+    "sha256": "2a6e109d578ad03d917643f358546073e65a616829cc4be2b690f1dbd51dd8aa"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/Resources/Headers/CommonJob.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/Resources/Headers/CommonJob.leaf",
+    "bytes": 1318,
+    "sha256": "574b8a72b808025317e4ffb4a08e5338a57c30fa3ffbff449516d56bad39397d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/Resources/Headers/CommonShop.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/Resources/Headers/CommonShop.leaf",
+    "bytes": 5416,
+    "sha256": "9b84f4950a1b8baa857552d3a50d95e825538c81958dbc126b7741fc26d1b397"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Code/Data/Job/JobDesc.cs",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Code/Data/Job/JobDesc.cs",
+    "bytes": 6940,
+    "sha256": "bf74c2c8e474042dd70ca7891538310c858336d3d14b58a14b0428cc7909e6c3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Experiments/ExperimentResponses.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Experiments/ExperimentResponses.leaf",
+    "bytes": 5621,
+    "sha256": "ec866542ebc777d3ad67f7b70e221da7ad3e61b3b275d0e405130fc62fe61f24"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/AboveAndBelowVisualModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/AboveAndBelowVisualModelScope.asset",
+    "bytes": 1017,
+    "sha256": "cd0f454f1fcf610932a7dd28dbc09ecbcacc77f96e3636b4a67aeebb0e66fa23"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/above-n-below.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/above-n-below.asset",
+    "bytes": 7464,
+    "sha256": "0ff96d0257be086dbe607ef491ff54b483173116bfd076a5c7de5abfc5367f03"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/script.leaf",
+    "bytes": 4773,
+    "sha256": "295ceba9b035669b7c6b5c60a70b51d23fd94ec6c9d8caffab3fc8569b98644b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-above-n-below/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "c33755e1a1b2b9a9a22a8c3163d5956a0426d251455ba09dccce77578ffa9e51"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/arctic-cause-of-death.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/arctic-cause-of-death.asset",
+    "bytes": 6244,
+    "sha256": "94c2e68338ad54d9474ead0e7efc1f69f44f0d25497be9717b9a0fc2f6509071"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/script.leaf",
+    "bytes": 12138,
+    "sha256": "eba2e1afe0896ea6ee9ceae3eeaf3d869a21e50603cea99df30b5bfe8ef4f493"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-cause-of-death/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "a4981b34060585f6a32708c71cf7e0abb9bfa3f865b498d8d23080e4df498266"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/DisappearingAct.jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/DisappearingAct.jobModelScope.asset",
+    "bytes": 1039,
+    "sha256": "d4c2b0d8502a1e3c489ec2b034d4a699f0a0488f7064530b660168abc9450948"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/arctic-disappearing-act.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/arctic-disappearing-act.asset",
+    "bytes": 5607,
+    "sha256": "05b0def1294e6e743b1548824178c2c560fe260b65e25078222e25ff670d5baf"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/script.leaf",
+    "bytes": 4468,
+    "sha256": "cceadc208858bebbfa295b414b09ce46d8cd9cb01443bbfba14a3eb3bdbc3587"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-disappearing-act/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "08390f216f14a47b7f38c81dbe09d83262a2ee36ce15b688bd5949348e78c9b2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/EndangeredSeals.jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/EndangeredSeals.jobModelScope.asset",
+    "bytes": 1283,
+    "sha256": "65755afd2ce7b89c106611eddea5781ed6d24f7bfce8bb39a446f0ee2347c363"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/arctic-endangered-seals.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/arctic-endangered-seals.asset",
+    "bytes": 5085,
+    "sha256": "188be12235243d90cb20e4e30afe5788621be8a2af5d6f8ef7870d9c6e525c13"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/script.leaf",
+    "bytes": 9955,
+    "sha256": "4df1a0059644e3b01be64e1ce028fdadfc51e68fdc84ce4aab25507e0159c325"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-endangered-seals/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "cae61610aba1188df3f00b113e3efc952cfa87c28c59fce2996ba85a075ff885"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/arctic-in-ice.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/arctic-in-ice.asset",
+    "bytes": 4672,
+    "sha256": "1c31c4a2fbfa14b176c097504a469fa7c5dc30b4bfacf2fecbd6b1bf4d4c3f13"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/script.leaf",
+    "bytes": 9268,
+    "sha256": "424d8240bba2836a42e82e6a79acea7b850badfb66a60c7d7abf3b9d7c6ab084"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-in-ice/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "fe7ebc6413ed13f9d8ab76eef409d31a035419515c7f957917ebc5c4e5fda420"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/arctic-isolated-instance.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/arctic-isolated-instance.asset",
+    "bytes": 11365,
+    "sha256": "bdf9ac79f4a26b5af2000fb03893a954642ba898851a67fc85cd8ad90b767f64"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/script.leaf",
+    "bytes": 14111,
+    "sha256": "034c0c42a23bff46cf230c0a20fa2d89de5fa63d0c7762fd2d70b88ad16793d3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-isolated-instance/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "bfaf4c39ba7816406ef6143ac08b34d06f016e48357bcbd0a5031e4b287820cf"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/arctic-missing-whale.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/arctic-missing-whale.asset",
+    "bytes": 5263,
+    "sha256": "08bb5320f9ee98d8fbad007b06c8268022b9dbad7a058e1b74146fa6b2dee409"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/script.leaf",
+    "bytes": 9032,
+    "sha256": "410fe52942a2789a5e9bca9a57b6634df801ca41ca811fd600bae3478e1e0d41"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-missing-whale/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "cb8cb0bb7bd2d93be4286ae8ca889489a34dc1d5c1bd592416a732adaa72f4e5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/arctic-picky-eaters.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/arctic-picky-eaters.asset",
+    "bytes": 3952,
+    "sha256": "f3fbd622917f59164fe275023a023bffa235e24947ca75a51915db0b7440ea89"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/script.leaf",
+    "bytes": 6605,
+    "sha256": "8e43c7110b542cc8c1723ae3bb319aa799f965604c35b2b21cc1a2f8f57f2961"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-picky-eaters/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "ef9f0255674a333b4fce436454957cd9b74f1d9d3a957264853fab494deeaed0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/SalmonCompetitionModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/SalmonCompetitionModelScope.asset",
+    "bytes": 969,
+    "sha256": "d7ce359cbfff6c7a5fe50d25d01d0a6aa787e248f6686be77456c70a25d0ae59"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/arctic-salmon-competition.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/arctic-salmon-competition.asset",
+    "bytes": 4364,
+    "sha256": "078fb6ffcf6fb29f700a79cc941622c36d0bec0f1f575d146c7ab9232b57a40d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/script.leaf",
+    "bytes": 9365,
+    "sha256": "e06cc1b72f0b3b13833f314188f7e1886557da141dbfa03a7408308e930e1e36"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-competition/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "af91b3460af0acdacaabcb9101596593f89904e638ee0b452d85d49d9736803f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/arctic-salmon-monitoring.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/arctic-salmon-monitoring.asset",
+    "bytes": 3025,
+    "sha256": "83aa852c144e0e283f81c8e25c0102823c2e5bcd9c8991b9a230d767e5b0908d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/script.leaf",
+    "bytes": 3809,
+    "sha256": "8211fa3be707da0f59105ac45cdccc78550704a6a9cb385562ba8660405eee9f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-salmon-monitoring/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "e34a7c5cfaaaef8a6cac1837c135e706eb4561261f364ef64f85cba310392510"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/arctic-seal-habitats.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/arctic-seal-habitats.asset",
+    "bytes": 8213,
+    "sha256": "e907dcd1055e4f9364f1509e49911c859b9ac03fd6ce10bb594906c61ac0303f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/script.leaf",
+    "bytes": 7462,
+    "sha256": "3c4d2fdac9aee8fe4ef2a324bf0ccdfbefefb9a0a3c12abda9be225f7e72febc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-seal-habitats/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "c7a1c12007be424bdd5bd1559f0e3c222efc9f5988c6bc366e44cb94470e35b0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/StationarySurvival.JobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/StationarySurvival.JobModelScope.asset",
+    "bytes": 938,
+    "sha256": "957157d608915960e0ed488364e2c16e94794f5ca5d2fbd0caac40421d7fc9ed"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/arctic-stationary-survival.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/arctic-stationary-survival.asset",
+    "bytes": 3175,
+    "sha256": "44f8eec23e8394e35af3cddf7aa8c6cf8271e713d350105ed65099c0727e642b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/script.leaf",
+    "bytes": 4024,
+    "sha256": "d15d467c74b786e6d3f59963ef0d6b14a6fb9396fdf14ae75c036115223d9920"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-stationary-survival/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "101ab8473f95f1468f4f69e4128918a8cb18ce15f1c9e28363d1eeec7349dd6e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/arctic-time-of-death.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/arctic-time-of-death.asset",
+    "bytes": 5690,
+    "sha256": "b44d13e96ce376374cbdb34456fbc0848371f3b26921b11831ee6599b5752ef0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/script.leaf",
+    "bytes": 8364,
+    "sha256": "7afdae6a9950c196a575d23c82972dfa43acdbd59ef062dfa500f1c29d543727"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-time-of-death/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "34e4bb7348af71efcd84d1529d4b946d726b2b015808eb0184802a7c7aeeb0aa"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/arctic-underneath.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/arctic-underneath.asset",
+    "bytes": 3538,
+    "sha256": "6384bf5567aad741537248e82d5189bdc809f76190a0ab52aed35d78e1cc1130"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/script.leaf",
+    "bytes": 6483,
+    "sha256": "1e23fb5656a193a02890cf84c92edda4ff9b377146dd340f101070e3519b3ee5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/ArcticStationJobs/arctic-underneath/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "8f8b5b78ba44859d10d78754dcf7d7bac18fc67c2bde0899970bf85a9ecb5b3f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/bayou-alt-energy-jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/bayou-alt-energy-jobModelScope.asset",
+    "bytes": 1184,
+    "sha256": "f0828ad0ac89f879102960d4d396a4705d84da15198d8422b3cf80d391a2513e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/bayou-alt-energy.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/bayou-alt-energy.asset",
+    "bytes": 6998,
+    "sha256": "af36519a4276ed5e817be3208968f9a981e9a7728492ef62d9448bd710e0106a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/script.leaf",
+    "bytes": 9520,
+    "sha256": "4895d7eb178d4cbf9bdc4fb80c0859bdca8707db563a67605099f409ebe72e3a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-alt-energy/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "d07d39fd08ea197a09772e92822cd06e6246649effb5499f3a0641b227a9f828"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/bayou-blue-waters.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/bayou-blue-waters.asset",
+    "bytes": 7822,
+    "sha256": "e8caf0fc9745536c85b0e0a145ca74000527ec491c4748ce3b88e6923fc7aefe"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/script.leaf",
+    "bytes": 8338,
+    "sha256": "17c23b38ace3681c122a56788e48952097efdae1a2c6a944002cbafe1c8c8f8c"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-blue-waters/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "1f06572d8dd482b4c6938287ca8153867684f13cc2206560e06a7af1569848a8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/bayou-boom-cause.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/bayou-boom-cause.asset",
+    "bytes": 3768,
+    "sha256": "5db83445b8e06a562c365bc631327c9af50fbffde0f69d1948e1e723fc456c2c"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/script.leaf",
+    "bytes": 6161,
+    "sha256": "296b9d586cc548890b3ac5b9fc957b5888ac6815a2af8756f5efff93819da0b0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-boom-cause/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "2320e211de0c7f0821cd1ed2edc1a37de3086d7062c381b542000ceb0cfa418e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/bayou-dirty-detritus.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/bayou-dirty-detritus.asset",
+    "bytes": 7719,
+    "sha256": "8823c5da4cf516a2672fa2329c3a8f005295c5a9079293e34068fdb1a348dd26"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/script.leaf",
+    "bytes": 6833,
+    "sha256": "66747de33e0b3acf378f9957f2b005b49257d93996b5d51ae9cb739252faea5e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-dirty-detritus/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "5cdb3197f313418c03a2f89c2c6f5a2c2c65b3221bbae16f2ff88a9a8e947cbe"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/displaced-reef.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/displaced-reef.asset",
+    "bytes": 6794,
+    "sha256": "5cccb01040e5a2446b1408548cf696da80f64ff1d170027e07e97f8a4f4a08e2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/script.leaf",
+    "bytes": 7184,
+    "sha256": "6fa6fe29beee71131ed94d06686466341cd2f92d174e33dc883b57bf310c57ca"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-displaced-reef/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "3d14ebee5c201acfb12e37b81a9cddf472acf6a2b13e978361f1fb3f688ec013"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/bayou-hide-n-seek.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/bayou-hide-n-seek.asset",
+    "bytes": 5822,
+    "sha256": "0ffb71fa11c25e33ebf6f67ec139560086d832b7f63cfc20b13db5973a806bcb"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/bayou-hidenseek-jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/bayou-hidenseek-jobModelScope.asset",
+    "bytes": 1203,
+    "sha256": "1fa7414504a3dcad93756733813f0030d1bfd18d8fb36b71740f426e95eed354"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/script.leaf",
+    "bytes": 11619,
+    "sha256": "b894c9771d87ae5efa526091c282fdd0e8bb747b8d58135049c7477c9c7cb4d4"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-hide-n-seek/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "34c2b3edbca5f466417446f06a75d2c31604ea9a9bbf41bab8b036da9f3b25a1"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/bayou-methanogen.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/bayou-methanogen.asset",
+    "bytes": 4753,
+    "sha256": "defa453ab55c1dba7f71b7a349a24a03e6c5fd3742488ed155e35fc64f8c0305"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/script.leaf",
+    "bytes": 6465,
+    "sha256": "921ecc3c078f5934ff41dfe6ce8566d91f84301a4207d1174a0bebad77a7e7ce"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-methanogen/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "91bd2bc4b62ec64786288e19934be0ef896e17d54f0c7fe59e146892000631ff"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/OxygenTracking.jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/OxygenTracking.jobModelScope.asset",
+    "bytes": 746,
+    "sha256": "f96a5e7d544e815325f3046ffce5fb33aee08076296bd07b6d05a63c56e96361"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/bayou-oxygen-tracking.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/bayou-oxygen-tracking.asset",
+    "bytes": 6441,
+    "sha256": "40775221ec4cdfbb5897bcfdab19b274f40317bbc77553fb8c5a95b5290da8c3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/script.leaf",
+    "bytes": 5611,
+    "sha256": "1b7c591f3919a2d3c4e14e489f5a03e0e50eaa89f85ad33d7e221e9f77c64eb9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-oxygen-tracking/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "d286f49a06be876d8672f3caca6d665f33d53c05fc5cc9a70e3a15dc7f0f52fe"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/bayou-reef-decision.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/bayou-reef-decision.asset",
+    "bytes": 3217,
+    "sha256": "40e44f345a40f09681e52f32bce2fc84e4b72a24916c6654627ec116c249f365"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/bayou-reefDecision-jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/bayou-reefDecision-jobModelScope.asset",
+    "bytes": 1462,
+    "sha256": "5801b9a48235bc680a9c458fdd00f0887186702236848b83e6457e4da041afa0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/script.leaf",
+    "bytes": 8829,
+    "sha256": "6f01d323aeef4f028d467e2dca578aed26b39bec4bd199b5322ff57572f8dc06"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-reef-decision/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "25374fcadc17a2d00ffd80562e3f20e46cd8784d4f7cfa9a254d2ae60c0ec6ae"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/ShrimpTastrophe.jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/ShrimpTastrophe.jobModelScope.asset",
+    "bytes": 1334,
+    "sha256": "6816392d2a76edcd2088b626deb0c3810e42766ae0a79af45336728c6cd8847f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/bayou-shrimp-tastrophe.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/bayou-shrimp-tastrophe.asset",
+    "bytes": 3362,
+    "sha256": "090f5d19af22b7b9625864d81513121db089a980ea4f83388df37b72c46c9967"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/script.leaf",
+    "bytes": 16452,
+    "sha256": "46836e2d2b03117d2c1e205dade9e33aa4abbe1c43e64d3d638953564f755362"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-tastrophe/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "c2ff8c239c6c70006899babada6b067fc5a2f5f4d10bf0864da983390bd395fb"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/bayou-shrimp-yields.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/bayou-shrimp-yields.asset",
+    "bytes": 3241,
+    "sha256": "77aa6252545902e27c4f434451ff41304b4990424a940c19dd9b365eeb4ee2ee"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/script.leaf",
+    "bytes": 3733,
+    "sha256": "b17610be6ca2d51e2509269e4b254626b4869e490ab9e562970fe379c60c9ae3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-shrimp-yields/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "86fc2ea4e4823f955b6b43152ad68b3050432158c72eb3b92e48c99adb766c47"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/bayou-turtledanger-jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/bayou-turtledanger-jobModelScope.asset",
+    "bytes": 966,
+    "sha256": "18529bf2897f73db920f58ae4990aefb56218877674a8a9ca876862cac81394e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/script.leaf",
+    "bytes": 5678,
+    "sha256": "b59b33bc710d9042d3fb11bc8f2ec271b3de8ebda0c29c73eb668f25776539e2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "06a478a960b64b355c62769228bbd564f8bf701d8ec4a17d7535c069172aa09f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/turtle-danger.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger/turtle-danger.asset",
+    "bytes": 6018,
+    "sha256": "eebc36641ab19281a2e07b905aad47419f7660791a31950d880624438db5edc3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/bayou-turtleDanger2-jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/bayou-turtleDanger2-jobModelScope.asset",
+    "bytes": 1227,
+    "sha256": "64747fb2abab189664981a86f2cbfb427ceffa8adc27f7589c90ab1e4f848d00"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/script.leaf",
+    "bytes": 11052,
+    "sha256": "b3ffd1752cf441822f43282526a8a3f2fcc660ef61afbded7406fc0a70154ff9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "57d55e5bb2ee2ce2362ff67df7f294135b7a1b7759e11ebf1259a711162376f0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/turtle-danger2.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/BayouStationJobs/bayou-turtle-danger2/turtle-danger2.asset",
+    "bytes": 6478,
+    "sha256": "31ba62dc1f758b483baf9ba5d1c8836b65d5b17d8245cb4f3c98b9cfcf0c9479"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/CoralCastingShadeModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/CoralCastingShadeModelScope.asset",
+    "bytes": 914,
+    "sha256": "86d97cc3d6771b3eb5bdc8806d3527b7fe7ac049e397e2e48d76ce1959411b27"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/coral-casting-shade.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/coral-casting-shade.asset",
+    "bytes": 11122,
+    "sha256": "25fed8b050de33dbcbaada7c78348625489426eaba310bd2af8081985f828aa5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/script.leaf",
+    "bytes": 19763,
+    "sha256": "c2ef9b963602324af664512865e037800b78ed4eee03132324d8f32878c7b445"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-casting-shade/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "0e82e21cd3cd556a4efe9db0b6edbb2f5f5aee689477dc0631c564706e6b9a77"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/coral-eat-seaweed.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/coral-eat-seaweed.asset",
+    "bytes": 2962,
+    "sha256": "07a8d58678433cd2ee66d26ba07b881af832d9c00e72b9a7b835ae44d2e5119b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/script.leaf",
+    "bytes": 6223,
+    "sha256": "543597e54abd09ddb471847d7e4df80d58117ae05f02078e99e75b7551c2409f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-eat-seaweed/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "e51c79a9b46565f8dafddea8aef696802487caf162a1ed6da7657a3d3b018675"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/coral-fake-fix.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/coral-fake-fix.asset",
+    "bytes": 5467,
+    "sha256": "2819bc15153b9527c52b254fdfed2efc2327891ea1a2481856f819b0b81e4738"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/script.leaf",
+    "bytes": 8639,
+    "sha256": "dfed850ad965041ef05a691458c90e744703433cbded2bc7449d4b1fb5e4e9c2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fake-fix/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "924a64be67c0b5f66f67b384632ebaa2b8f41b4c54bd323ec181d36ddc0c3c79"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/coral-fishy-bizz.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/coral-fishy-bizz.asset",
+    "bytes": 6290,
+    "sha256": "5021d23f9f785451acd0e225744cbcb085170130ff5332c6b1a78c20f325d76d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/coralFishyBiz.job.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/coralFishyBiz.job.asset",
+    "bytes": 955,
+    "sha256": "0e8a9fd32efe2acdd978c5c24faa8baafce177091179dfc45ec529e8a7e71e0e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/script.leaf",
+    "bytes": 10784,
+    "sha256": "ae972207c8c6d348c20df8c6402f39b31f2e0800fcc3297c623334b8b064a425"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-fishy-bizz/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "cc026c253f701ede060327827245855c3359ee4154483d34ea70eded3c8e4b60"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/CoralHuntingLionsJobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/CoralHuntingLionsJobModelScope.asset",
+    "bytes": 1581,
+    "sha256": "5e49b3abb47127fe16cb4bf69326e538872056e420679dbd1df421fee4a96247"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/coral-hunting-lions.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/coral-hunting-lions.asset",
+    "bytes": 27631,
+    "sha256": "d113073e0e4370e08212527c393171e33a948dbf7266b893dd8d537f9439e42e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/script.leaf",
+    "bytes": 20280,
+    "sha256": "949af1bd7f6311735e00d9be0c495c5a5e7d76fed44e0129cb4a1d664dd8d914"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-hunting-lions/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "1ab0b2d67ff060330f3e5b5f175a46234163f64a40a6006c8de0ba54e3dcdd46"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/coral-lionfish-conspiracy.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/coral-lionfish-conspiracy.asset",
+    "bytes": 5589,
+    "sha256": "77352ee257344e68715895e73946bcfbd9fb0a42e13fc2f775ede22c16ccbc7d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/script.leaf",
+    "bytes": 6862,
+    "sha256": "15855ca7389181563dd2d0ba44131d83a818e0c87f09b8b50174dc3aea9c8022"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-lionfish-conspiracy/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "c29e0cbb64637a81f93d1380513031b474648f554b5fed34c5f21dcf1f4cfccd"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/CoralMuchAlgaeJobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/CoralMuchAlgaeJobModelScope.asset",
+    "bytes": 829,
+    "sha256": "cac797f2775eb67413b6e4447b281255fcf1d345067994d0ff47173c97daca7c"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/coral-much-algae.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/coral-much-algae.asset",
+    "bytes": 8843,
+    "sha256": "9125224733b50d40eb06184177e8d67105867d340aa19860aab4dfa5f2b2a702"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/script.leaf",
+    "bytes": 12813,
+    "sha256": "f33c763cf93121351d2c7b0b167149214f5d8e0b4af82e89551e274b8d80b4ce"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-much-algae/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "b5a92c96a4d7313bafe2a31ff3aba174cfedd0e25b57f2dca6fcb69afb196851"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/coral-ocean-plastics.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/coral-ocean-plastics.asset",
+    "bytes": 5859,
+    "sha256": "e940bf789f907767a77b33a80bf8953705e3adf774dcdee9072202fde59e574b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/script.leaf",
+    "bytes": 5289,
+    "sha256": "5a0921ec691da7659e92018ac843c5516937ad24047eeee1882bdcb3f1af294a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-ocean-plastics/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "f272a87e59571024277861c6ab9fe561883cd9ecd8f4ed54db30f47ab29c885f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/coral-stressed.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/coral-stressed.asset",
+    "bytes": 4060,
+    "sha256": "e11205bad11108e2038c6a57eba0b7e0e504848f07cda67947aaff98a540082e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/script.leaf",
+    "bytes": 9388,
+    "sha256": "5b53c9393c3f04fea493836de4f0268fabc0f97366eac6415cf02a38c274df2f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-stressed/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "2b88e1f8fe9cd03428637da74313574cf6df4f4be29435cb1f2f978dedbd556f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/TangCheckUpModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/TangCheckUpModelScope.asset",
+    "bytes": 938,
+    "sha256": "e8a2d95b4c34340d5e387da64e7846aa23bc41257b5b007e33da9c8a898e2b88"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/coral-tang-checkup.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/coral-tang-checkup.asset",
+    "bytes": 7341,
+    "sha256": "5bd487c1bee474d8b05787cd9435cd1a7e2c9db82d0de298d395bfec3b59e751"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/script.leaf",
+    "bytes": 14157,
+    "sha256": "24557500bc0ba59dccbe62f93aa3a4a088d905291082bd7202365df4929a51ce"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-tang-checkup/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "d4b3c9cb134dcf19c80ce76736ba677d4a0046310d5bc17abf1f03ea0c862d5a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/coral-turtle-population.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/coral-turtle-population.asset",
+    "bytes": 3810,
+    "sha256": "3ae1f7d12782522a9d9225591ddb0d0d3aad6877a4a832411f30662cd65f24a4"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/script.leaf",
+    "bytes": 6717,
+    "sha256": "5dad802512d231130bb03ea575dd572a3b6285e498649f7467e3914add73a5d2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-population/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "73ce56ec539d19ac9c8d1e7955fb1a10507a68ffa5111ad577b1314bf35b3978"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/CoralTurtleStabilityJobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/CoralTurtleStabilityJobModelScope.asset",
+    "bytes": 941,
+    "sha256": "28c55fcdd344451e07e40e9db3193c2508064f6d00db2cfec38f216c08ff17c2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/coral-turtle-stability.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/coral-turtle-stability.asset",
+    "bytes": 6358,
+    "sha256": "a790320af6389879eaf6496a40d05a736eb3ce4aed79a7086c7acc887e22664b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/script.leaf",
+    "bytes": 10284,
+    "sha256": "50693644a4e40b086323c79482cbe0ab49fa67359e25f735e25b2ba7d96881c8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/CoralStationJobs/coral-turtle-stability/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "017f7c4bfbc75b534f79042da615f862f2a9d73a20c3df1976c4c318173199e3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/FinalStationJobs/final-final/final-final.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/FinalStationJobs/final-final/final-final.asset",
+    "bytes": 7108,
+    "sha256": "3c16830c3cc953656665c61ca3e2a3b41e151cd3a83ae25ec9e1a00f77df6c90"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/FinalStationJobs/final-final/final-final.jobModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/FinalStationJobs/final-final/final-final.jobModelScope.asset",
+    "bytes": 1039,
+    "sha256": "9c3ea7a621036ba3d2f93531847d5f64c64bb08a90cb99d9e36a44ebf73887bc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/FinalStationJobs/final-final/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/FinalStationJobs/final-final/script.leaf",
+    "bytes": 8576,
+    "sha256": "62c1e8d96b23624dec847b2cd34a1c4e9c60ee6553e3248edb699da2d70c8609"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/FinalStationJobs/final-final/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/FinalStationJobs/final-final/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "3a98fe3493ad3d019e8c18e052cd0e309e6c01c9efd7d0633d3ef52920c9852f"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/JobDB.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/JobDB.asset",
+    "bytes": 5357,
+    "sha256": "dcc7e199c791f8acd78fa69314c563e9ae0cd2e3d5446d4815332732073c1e4d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/kelp-bull-kelp-forest.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/kelp-bull-kelp-forest.asset",
+    "bytes": 3762,
+    "sha256": "01a88ef75ff48208dbee500df4c5c8744027c8dd61fd435d804af85061b46b29"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/script.leaf",
+    "bytes": 6459,
+    "sha256": "96bc81af96c697ec3383b9b806a6d7fd9c0ae861a887d046d8dc2203ee1cd3ad"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-bull-kelp-forest/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "06750afb3dbafd216f920495953c9270a2821a9e1e88d35aeadb3eb8193eb8f1"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/KelpEnergyModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/KelpEnergyModelScope.asset",
+    "bytes": 872,
+    "sha256": "8ed60275e169cc503f3204ce9e6a912daa46e1078877aa7b13060a802646f456"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/kelp-energy.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/kelp-energy.asset",
+    "bytes": 2972,
+    "sha256": "9174d5773cb40dfe90bc80efffccf4ddf6dd93c3e881cf91b65c0f820a3dfb31"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/script.leaf",
+    "bytes": 7713,
+    "sha256": "f622942d322be62a199b75b430bb941759744bbf8bee5e20c72bf01aadaeeae2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-energy/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "4e6d031c2b7529c92c2bf35cc95be574757a2b8cc64df7627104e4db109165c9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/kelp-mussel-fest.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/kelp-mussel-fest.asset",
+    "bytes": 5870,
+    "sha256": "1104c7a749ffea74f7996d7b3ad6f3fa6b1332a43d36efa2bdc1f60b20a86576"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/script.leaf",
+    "bytes": 6918,
+    "sha256": "1ea10a35a1d7f22bdfdc7401eda2c6c1648f017a732068e7ad0e3d402f1d3f48"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-mussel-fest/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "dc5a0088be19ae9410a2980c46f5eca6b17ee9e90ed94d20cdfe4c53d4c04f21"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/kelp-musselfest-solution.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/kelp-musselfest-solution.asset",
+    "bytes": 4077,
+    "sha256": "60fc0e8309d856915a541161581cd1949c05adf1ab60ff0c72346773b5159339"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/script.leaf",
+    "bytes": 6767,
+    "sha256": "c769debe075192fb74d4c6346201b77e8149e3916588bd6e9c84ecd4bcd6f932"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-musselfest-solution/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "eae49d9eec3660522661874e7bc1b0df990cc66e71337b2b07bdeb5a7e5a3830"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/kelp-refuge-failure-simulation.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/kelp-refuge-failure-simulation.asset",
+    "bytes": 3168,
+    "sha256": "02101e92ed767f06ae70ebd535a2addb8c301ae326d74550fe20e3872ffa25b7"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/kelp-refugeFailSimulation-modelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/kelp-refugeFailSimulation-modelScope.asset",
+    "bytes": 1125,
+    "sha256": "aed654c2654922bf75a58ddddba4fc63183039b2c09ad0732da17fcc798b5334"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/script.leaf",
+    "bytes": 8619,
+    "sha256": "98e2c55abd7f317384d1244df92099a6a8e9db24bf9aded0fc9849fc6ec2f916"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure-simulation/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "2bf2a553390ced028b1feb0a77170111df2b9027956370cf00b6c47bedd92ddf"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/kelp-refuge-failure.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/kelp-refuge-failure.asset",
+    "bytes": 11043,
+    "sha256": "48f5e2698e1ece9b0fe29ef9348bbf6a71aa37c23123ad325578589561ae21a5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/kelp-refugeFail-modelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/kelp-refugeFail-modelScope.asset",
+    "bytes": 1022,
+    "sha256": "39bcf6295c9400a2b2e927d72f2c004584eb9b6a539fefdc496846e3113b4ef5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/script.leaf",
+    "bytes": 13959,
+    "sha256": "02ecfd4888f62e6c9b0df3d714670c9d665853f86ccd955f1f688c4972efdf28"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-refuge-failure/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "a7505e4befd8a8333aece5619453a2203e2ddfa04e86229b4c63af331cf49492"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/kelp-save-urchin-barren.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/kelp-save-urchin-barren.asset",
+    "bytes": 3083,
+    "sha256": "21d792507d884210b7882215b5b56d618123966a8916d07e09e250ab9054b1d9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/script.leaf",
+    "bytes": 10771,
+    "sha256": "0ff0c01298d7f745c269c94f958ee45fe58d6fe3d904629c263092f0cc1d042d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "e371bcdd9d2abadf23aaae4eec436daf06c7092c8b5e6b6eea75b9e1d7b27c01"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/urchinBarrenIntroduceOttersModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-save-urchin-barren/urchinBarrenIntroduceOttersModelScope.asset",
+    "bytes": 933,
+    "sha256": "0444b5ce84bceb9340af919c6bb4a54019ef49befb69a856717c466322d40626"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/kelp-shop-welcome.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/kelp-shop-welcome.asset",
+    "bytes": 3765,
+    "sha256": "0fcdab8971debbcbf97b47d564b3ad0157a3a744ebddb0050383509382969a8d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/script.leaf",
+    "bytes": 4426,
+    "sha256": "e595a35979d31a6611b95f5057d6f7fe17953d90b4492ed1e5219f599dd6ddf9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-shop-welcome/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "f6e4da1fa4a8bd60acbc377c71e3090c6b181cfa6af9d66846e739fe844f58f9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/kelp-start-refuge.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/kelp-start-refuge.asset",
+    "bytes": 4592,
+    "sha256": "2cbf33da85000705bfe444b5e09ad56732225a2228dd745eaf0e6919c0ace99e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/script.leaf",
+    "bytes": 5288,
+    "sha256": "6c93ad0b981cea13c5fcbfc45af275850b676fcafb03b838682320024711e348"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-start-refuge/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "17136e201eef27776bf9b61d96d52c1be1fcd17a518aebeb343482ff250b7163"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/UrchinBarrenPredictModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/UrchinBarrenPredictModelScope.asset",
+    "bytes": 842,
+    "sha256": "078437b4260b67f711f5aa5b719063c20ce96f3fab68dc004a138189f7a961fc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/kelp-urchin-barren-predict.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/kelp-urchin-barren-predict.asset",
+    "bytes": 3133,
+    "sha256": "1e4ea0de8f685b71273855ee3f069561a35fc697d41fbefe6d12f082b4d955dc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/script.leaf",
+    "bytes": 12008,
+    "sha256": "4ba41a3b997cd80310967958f2f309523279da64a63da82fc0bd02969183aae5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-predict/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "e9683b2c3422b1f5b97d4d4425a228633e354219313278e0c5031b3a8cf5927d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/UrchinBarrenVizModelScope.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/UrchinBarrenVizModelScope.asset",
+    "bytes": 821,
+    "sha256": "7e7871e7a9252bb06c257a65c4f108e8711dfc6bfd74029842625aa60649b6bf"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/kelp-urchin-barren-viz.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/kelp-urchin-barren-viz.asset",
+    "bytes": 6482,
+    "sha256": "bff970ff2a0114f22209ae956bf6746770bdfc26a0385dbe83712fc513ba2caa"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/script.leaf",
+    "bytes": 9564,
+    "sha256": "0c0f2217b80d3307edf56264e39f494291a94dba434c788d28ec76f5b83817d4"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-barren-viz/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "a2f6fb03b90eabe7b517dc4d3af1aeeb33d3e3f4feac211b8d017887c594b87d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/kelp-urchin-farm.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/kelp-urchin-farm.asset",
+    "bytes": 3890,
+    "sha256": "9bc84c9d40b0f8f413b147d94fd4a4527444755ed81959f17d22ddd3c92464f5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/script.leaf",
+    "bytes": 5021,
+    "sha256": "382d2a48df6ee8a918947b9b4da815b154b56531da315c81d9ca2e28b563dce6"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-urchin-farm/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "9d20b6e123390373e1bff0be07fb5196e2d3e67f39f0e4769cf2ed840ba1c4dc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/kelp-welcome.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/kelp-welcome.asset",
+    "bytes": 7324,
+    "sha256": "b2c2f51001dd652a50f98384e94e0904963e14fe93d90708f32037505757d2aa"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/script.leaf",
+    "bytes": 14038,
+    "sha256": "44cd27d5b67ea4c71c4526b495258bb7de3594944d8d95e46f86469762e2a79c"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/script.leaf.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Jobs/KelpStationJobs/kelp-welcome/script.leaf.meta",
+    "bytes": 285,
+    "sha256": "fdaeec4377fc44802c0499cfc9bc39b5a31d18fbd7d1dabe81d0e7cde4952702"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/Dream05/dream05_00.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/Dream05/dream05_00.leaf",
+    "bytes": 303,
+    "sha256": "d359effa464a7c9c1e20d20d00b193ef17b4e70cb8f45048de8d597093c1a3ff"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/Interior/ArcticStationInterior.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/Interior/ArcticStationInterior.leaf",
+    "bytes": 2050,
+    "sha256": "067273f242743af132331104d7fb6355bcc1656c1d076c641a12293a4c251fd3"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/Interior/Job.Arctic.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/Interior/Job.Arctic.leaf",
+    "bytes": 7822,
+    "sha256": "fee5e81ce2ed3e8c9bfbcefea62f3143f009b3f2f8e5d53bae64c3f6b9be3be4"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/Interior/Job_Alt.Arctic.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/Interior/Job_Alt.Arctic.leaf",
+    "bytes": 5501,
+    "sha256": "a6ad3efee33feeb081a6c2063d0d5e98bc032c710af8d1283912af5d6271d0e0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/Interior/Shop.Arctic.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/Interior/Shop.Arctic.leaf",
+    "bytes": 10548,
+    "sha256": "120733fd9f272c0d51c453eaaa88eb74e61f4b67c2a23720f36fab158d5b0de5"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/RS-4W/RS-4W-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/RS-4W/RS-4W-script.leaf",
+    "bytes": 937,
+    "sha256": "d4655b8c6feb48e66d7c24b7c237bdd745eac643f1ee3ab161eb14ead9dbc548"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/RS-4W/WhaleTracker.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/RS-4W/WhaleTracker.leaf",
+    "bytes": 148,
+    "sha256": "c95a4552e5f807dd80db9cf1b081723d33b22302cf0b9fa5edf4699e3b128a6e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/RS-4X/RS-4X-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/RS-4X/RS-4X-script.leaf",
+    "bytes": 347,
+    "sha256": "6501db36642881256b1cabe8cd102b43e6f7f685f5d3c04c4062e40dc9194a41"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/ArcticStation/RS-4Y/RS-4Y-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/ArcticStation/RS-4Y/RS-4Y-script.leaf",
+    "bytes": 5009,
+    "sha256": "d235d48b8d68320cde1c1148721e725088e7686e0bb48b312ad4190c65b1ce13"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/Dream06/dream06_00.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/Dream06/dream06_00.leaf",
+    "bytes": 384,
+    "sha256": "a992f23a51e4e8ff6f6ee4b1aa938e236855af17152661af1f1b339c6dbb7899"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/Interior/BayouStationInterior.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/Interior/BayouStationInterior.leaf",
+    "bytes": 1138,
+    "sha256": "07e11da3982ab729e5d88ced42e6a568738665ae518d4f28b42dd547eeecb3af"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/Interior/Job.Bayou.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/Interior/Job.Bayou.leaf",
+    "bytes": 4988,
+    "sha256": "258c1056bf481d0c32a0d6f5e4e6cf1ef4c5f758140c572d6bde22d26d1b393e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/Interior/Job_Alt.Bayou.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/Interior/Job_Alt.Bayou.leaf",
+    "bytes": 4848,
+    "sha256": "0ebb18f1f211fb672456b6c36e510fca62c8a8f914092becd459457863371c52"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/Interior/Shop.Bayou.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/Interior/Shop.Bayou.leaf",
+    "bytes": 13298,
+    "sha256": "ff4f1b0948774a6247a780481c44f3f12f28aebf615a71f787c307c24addb2d2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/RS-3N/RS-3N-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/RS-3N/RS-3N-script.leaf",
+    "bytes": 870,
+    "sha256": "e22b663a5119cffa2a4c89276ec27c1c543d05cd0d152a0a4544d676eb757a9d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/RS-3O/RS-3O-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/RS-3O/RS-3O-script.leaf",
+    "bytes": 785,
+    "sha256": "2be6cd796c5651b779d5e316fec2cb744c595b83a4e38919d5164053bab1d7bd"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/BayouStation/RS-3P/RS-3P-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/BayouStation/RS-3P/RS-3P-script.leaf",
+    "bytes": 16,
+    "sha256": "fad3cf6731a18898fe0a01c71ded0146146a449ab225cd0ffe350e571c8e1ea9"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/BlockInteractions.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/BlockInteractions.leaf",
+    "bytes": 321,
+    "sha256": "db556cc53ecd8d883b3629fe70d76eecdabd232f01d9664e402c4e07a44e0f26"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/Interior/CoralStationInterior.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/Interior/CoralStationInterior.leaf",
+    "bytes": 2345,
+    "sha256": "828042bc0e9956018091ee6c34a58ce47caf0d3263e659dcc242677a20038320"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/Interior/Job.Coral.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/Interior/Job.Coral.leaf",
+    "bytes": 3878,
+    "sha256": "3cdf40ade77bb3d38ef986615b6f5b05ec6b370fda7cc0952af49dd1a72b4027"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/Interior/Shop.Coral.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/Interior/Shop.Coral.leaf",
+    "bytes": 14336,
+    "sha256": "78ff89ea58d3317315c02e4f9073f51c3d6ed533ac8ee72229e0521bb621d7c2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/RS-2R/RS-2R-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/RS-2R/RS-2R-script.leaf",
+    "bytes": 17,
+    "sha256": "b3c45b0a848becd122619faef0a5883dce2639e3e4d7737375d0237145c13c92"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/RS-2S/RS-2S-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/RS-2S/RS-2S-script.leaf",
+    "bytes": 1555,
+    "sha256": "8d19c4cc4f18bad0d0815f5de91ff05b940deb62579e72df5bf5c5319114135e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/CoralStation/RS-2V/RS-2V-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/CoralStation/RS-2V/RS-2V-script.leaf",
+    "bytes": 794,
+    "sha256": "6ab0c9a2fafefbb1753e37cdb28457579c1284b80138a0537ea3a5b3df7f6e36"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Dive/Credits/RS-0-CreditsScript.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Dive/Credits/RS-0-CreditsScript.leaf",
+    "bytes": 272,
+    "sha256": "255ff2be2913f6010101406702b39509a03e0487c42d4c1f3d0c1ce55874c06c"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Dive/RS-0 Cave/RS-0-Cave.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Dive/RS-0%20Cave/RS-0-Cave.leaf",
+    "bytes": 1340,
+    "sha256": "86432a7b8126830cf43bdccc32d82b6584c2677facee8d8226b8d5497f8e5266"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Dive/RS-0 Final/RS-0_FinalArea.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Dive/RS-0%20Final/RS-0_FinalArea.leaf",
+    "bytes": 4053,
+    "sha256": "11e5380db1d5f5099999205ec5c1f5de159469015c0ffe51ec3a9a18d9190df6"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Dive/RS-0-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Dive/RS-0-script.leaf",
+    "bytes": 3561,
+    "sha256": "0b70d43821e964f52a75f6755d6b7e64f5cf1f4299a503e7a61e66676f36141a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Dream07/dream07_00.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Dream07/dream07_00.leaf",
+    "bytes": 410,
+    "sha256": "3746f6a9d8d5109bc6288e07ec97ff750645eeaad0b4fc584157e7f0ff949055"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/FinalStation/Interior/RS-0-StationInterior.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/FinalStation/Interior/RS-0-StationInterior.leaf",
+    "bytes": 925,
+    "sha256": "72f4da7cf28c52b77786ba7d2e745b1d72d389b4367783184c7c359319489de1"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Dream00/Dream00Script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Dream00/Dream00Script.leaf",
+    "bytes": 316,
+    "sha256": "83667ed7587bfde2b2af8b8dbf2a4bd2bd92c1d402f3a00a348c0fb1ed61b516"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Dream04/dream04.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Dream04/dream04.leaf",
+    "bytes": 344,
+    "sha256": "722dce3829692a5d2b028dc27df8392a5ec6036af26de079d220b66bb4c7464b"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Interior/Job.Kelp.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Interior/Job.Kelp.leaf",
+    "bytes": 6948,
+    "sha256": "718fec6e9d47b2127bfcfe0c335e9bd76da4b82b19579b656be4023bf8e830c0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Interior/KelpStationInterior.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Interior/KelpStationInterior.leaf",
+    "bytes": 615,
+    "sha256": "b4a27b4b50ae9b70d5b9fc92ecb5cddaa58ea9e013b607ca5a4039886bd7bdb0"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Interior/Shop.Kelp.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Interior/Shop.Kelp.leaf",
+    "bytes": 18614,
+    "sha256": "dd8adb1c78cf30056d78859fa00a0644464984d3947415e2d825687b722ffcff"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/RS-1A/RS-1A-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/RS-1A/RS-1A-script.leaf",
+    "bytes": 96,
+    "sha256": "c6df9469773b95c124cb684a37eac2f5d1c5a630463e69cc51d1ce4df796bfcf"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/RS-1B/RS-1B-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/RS-1B/RS-1B-script.leaf",
+    "bytes": 192,
+    "sha256": "f08891be832d32c54b564bf316a709be00a78ae6345f36c972bd4bbe135da437"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/RS-1C/RS-1C-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/RS-1C/RS-1C-script.leaf",
+    "bytes": 595,
+    "sha256": "ac51e5498a7ce15eb528a6d2180288ac75997d6822010e9597197ab8c16b1d08"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/RS-1D/RS-1D-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/RS-1D/RS-1D-script.leaf",
+    "bytes": 16,
+    "sha256": "a4f7c3f1b6fb1f7d948c064b4a4c18ee1c01a2beaa131eb47a30798adfd85b53"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Maps/KelpStation/Surface/KelpStationResponses.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Maps/KelpStation/Surface/KelpStationResponses.leaf",
+    "bytes": 457,
+    "sha256": "fd72bfd377db7e1e4fc13f735d4038dbb58fa5d904f759e5d46c2e8d63b661fb"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Acts/Act1-script.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Acts/Act1-script.leaf",
+    "bytes": 5184,
+    "sha256": "6d1857e189ccc7eb6b684115d66847267d85419d03930ec9c444a2d3a10a2048"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Scripts/CommonDiveSites.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Scripts/CommonDiveSites.leaf",
+    "bytes": 10739,
+    "sha256": "7d3b94bdce11327612adeb0857bc55e252e632a55fdbbe865772f8913f189199"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Scripts/CommonTopWorld.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Scripts/CommonTopWorld.leaf",
+    "bytes": 1128,
+    "sha256": "c2aaec3ab5d2b2dadc594d06f40a1660ab0b8d4bf8615588b9a01eb77e3c949d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Scripts/Helpers.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Scripts/Helpers.leaf",
+    "bytes": 305,
+    "sha256": "ade016b35975268c9e772d181905cbee158162b62b663df4ae42d01fb75f6d8a"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Scripts/PartnerHelp.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Scripts/PartnerHelp.leaf",
+    "bytes": 2968,
+    "sha256": "46d62bc77b45bfa11a3048cb03f15829b6e83cc929eaf885346fae4db11b6636"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Content/Story/Scripts/Progression.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Content/Story/Scripts/Progression.leaf",
+    "bytes": 1240,
+    "sha256": "635bdbc88b8a4df43bfa1adb39ae5b114d26a61536e97caac9f7ba14c46c2df2"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/Analytics/AnalyticsService.cs.meta",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Analytics/AnalyticsService.cs.meta",
+    "bytes": 243,
+    "sha256": "29d546a2df39ff93c570f39aa37cbdc7fb77a97abea34299c7c932a7d418daba"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/Modeling/Assets/ModelingScript.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Modeling/Assets/ModelingScript.leaf",
+    "bytes": 4115,
+    "sha256": "0763e49ea041e8276fc46cb715fcd089165c57a4fc5d1c132756b13e5ab29c29"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/Ship/Assets/Scenes/Cabin.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Ship/Assets/Scenes/Cabin.leaf",
+    "bytes": 8078,
+    "sha256": "4fa5722901aa53b3a43fc2d85074f596790828ba2b98a72036395b06bda7fab8"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/Ship/Assets/Scenes/Helm.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/Ship/Assets/Scenes/Helm.leaf",
+    "bytes": 1069,
+    "sha256": "e2ae5a193368ef90fda5c580334cd163442f9d37c521b100edc402ed73a6f1ad"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/WorldMap/Assets/stationTransition.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/WorldMap/Assets/stationTransition.leaf",
+    "bytes": 3725,
+    "sha256": "49606422c0162a26cff7179d956dd0ea99a86a9fdf1c95d3a5737f5476ef84fc"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Assets/_Modules/WorldMap/Assets/worldMap.leaf",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Modules/WorldMap/Assets/worldMap.leaf",
+    "bytes": 759,
+    "sha256": "892ae6e5cf1f9557b7ea0526b6ecdafe634b31e18b1d9d60e58198b14f8e649e"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/Bootstrap.prefab",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/Assets/_Assets/Prefabs/_System/Bootstrap.prefab",
+    "bytes": 62466,
+    "sha256": "f56473cfe77cd63a855a49ea7d6051540f1a870d08af86ce8d24215f8cb3414d"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/CHANGELOG.md",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/CHANGELOG.md",
+    "bytes": 1261,
+    "sha256": "8060a0a4426295be29d9cd26977e30a45bb45298ebe9d827147f725a46bf0c92"
+  },
+  {
+    "game": "aqualab",
+    "path": "cache/wake-semantic-source/ProjectSettings/ProjectSettings.asset",
+    "url": "https://raw.githubusercontent.com/fielddaylab/wake/7f4852879d4dec31291b2d7b131c41b14b2e97de/ProjectSettings/ProjectSettings.asset",
+    "bytes": 19944,
+    "sha256": "4896d02c83b19a53a3e5306dd50ed8e184c9546637a0ad3ea8fbdf34b870528a"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-202508-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/LAKELAND/LAKELAND_20250801_to_20250831_87da683_events.zip",
+    "bytes": 242289586,
+    "sha256": "3fddfbc17cba7f5597f682ed18655f83d48ef3b4bbe26b74a835ae8ffc585a2f"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-202601-events.zip",
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/LAKELAND/LAKELAND_20260101_to_20260131_c8d103c_events.zip",
+    "bytes": 197991844,
+    "sha256": "6d9c40bb778273b8333e26b9581c289727698e732ef46da80eda2b39ee29c3ed"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-board-f5cafbf.js",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/src/board.js",
+    "bytes": 144305,
+    "sha256": "11f729432fd43f5774581d925a00e31c86ae167532b94b6bbf5035eb18d43d5e"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-gameplayScene-f5cafbf.js",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/src/gameplayScene.js",
+    "bytes": 7955,
+    "sha256": "d56081bab892ecf023df916d74cad2fe5a1cfb46c3735382da76bf8e2c0e4b47"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-logging-f5cafbf.js",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/src/logging.js",
+    "bytes": 33786,
+    "sha256": "407214d7b742625e395e69d90c89b1c4bf8599b767d64d94828d49348c268a02"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-readme-f5cafbf.md",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/README.md",
+    "bytes": 35879,
+    "sha256": "c781cc4fd294b59c77583413d441da0b9868a289ac98d058ebc735214e53999e"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-simplelog-f5cafbf.js",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/src/simplelog.js",
+    "bytes": 2403,
+    "sha256": "e0dbd903c905cdddb819633555dcf4c763d1af2cf3dc4dc199a8bcbf58c9cbef"
+  },
+  {
+    "game": "lakeland",
+    "path": "cache/lakeland-ui-f5cafbf.js",
+    "url": "https://raw.githubusercontent.com/fielddaylab/lakeland/f5cafbf06d4c371f67620d9f20ef70170a15dc74/src/ui.js",
+    "bytes": 172516,
+    "sha256": "e01d7a7d3c4c06ce1d531e0f1d18664bacde1a444d880d3a611594fb4f4b85c5"
+  }
+]

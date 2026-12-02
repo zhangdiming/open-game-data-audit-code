@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "date": "2026-10-25",
+ "purpose": "Separate the level-4 capped-minus-checkpoint Brier contrast of the frozen February Jo Wilder evaluation into a test-window component and a refitting component by cross-scoring the saved full-data models (review item C014)",
+ "status_at_creation": "Written before any cross-scored prediction was computed. The frozen primary analysis (results.json) is unchanged. This is a post hoc diagnostic, not part of the prespecified February protocol, and no model is refitted.",
+ "inputs": {
+  "models": {
+   "capped_checkpoint_lightgbm": {
+    "path": "build/transfer-validation/jowilder/prediction/models/capped_checkpoint_lightgbm.joblib",
+    "sha256": "279a8efc5337857dfbd1377f98e7de73009dbdec05ed67b5a930ae556ec83081"
+   },
+   "capped_checkpoint_logistic_regression": {
+    "path": "build/transfer-validation/jowilder/prediction/models/capped_checkpoint_logistic_regression.joblib",
+    "sha256": "afaa5a95487963c303f629815098aa43f5737608699b8e265171d620c9e0a308"
+   },
+   "checkpoint_lightgbm": {
+    "path": "build/transfer-validation/jowilder/prediction/models/checkpoint_lightgbm.joblib",
+    "sha256": "991077a0cf1f8f4ade77dc9807fe071d3c98765c284bdc0196f441d59d662bfa"
+   },
+   "checkpoint_logistic_regression": {
+    "path": "build/transfer-validation/jowilder/prediction/models/checkpoint_logistic_regression.joblib",
+    "sha256": "547db396cfb4e23dd40e0fbdc0f06fe692e1c45874e117b3a3c4554167184844"
+   }
+  },
+  "test_features": "February prefix and checkpoint features with the training script's cohort and capped-window construction (source/train_transfer_jowilder.py load())",
+  "session_resamples": {
+   "path": "build/transfer-validation/jowilder/prediction/session-resamples.npz",
+   "sha256": "41fecdcf1d1398541bb1a7386657ad04d77071ae2714cd26b42cdde2dfd78d8a",
+   "use": "the 2,000 saved test-session weight vectors (seed 20261028), flattened over training replicates"
+  },
+  "primary_predictions": {
+   "path": "build/transfer-validation/jowilder/prediction/primary-predictions.csv",
+   "sha256": "4028f5f15ae69a65853e1b27454bdfccd85525313b4d534be2e2537fda81a860"
+  }
+ },
+ "estimands": {
+  "notation": "B(m, w): target-macro Brier loss of the full-data model trained on window m, scored on February test windows w; m, w in {checkpoint (ck), capped checkpoint (cap)}",
+  "total": "B(cap, cap) - B(ck, ck), equal to the reported full-data contrast",
+  "test_window_component": [
+   "B(ck, cap) - B(ck, ck): checkpoint-trained model",
+   "B(cap, cap) - B(cap, ck): capped-trained model"
+  ],
+  "refitting_component": [
+   "B(cap, cap) - B(ck, cap): on capped test windows",
+   "B(cap, ck) - B(ck, ck): on checkpoint test windows"
+  ],
+  "identity": "Each ordering sums to the total; the two orderings differ by the interaction",
+  "groups": [
+   "all",
+   "level4",
+   "level12",
+   "level22"
+  ],
+  "families": [
+   "lightgbm",
+   "logistic_regression"
+  ]
+ },
+ "uncertainty": "Percentile 2.5 and 97.5 over the 2,000 saved test-session resamples with the fitted full-data models held fixed; intervals are conditional on these models, pointwise, and narrower in scope than the joint training-and-test intervals of the primary analysis",
+ "checks_before_reporting": [
+  "Model files match the recorded hashes",
+  "Own-window predictions reproduce primary-predictions.csv within 1e-9",
+  "Test-window components are exactly zero at levels 12 and 22, where test windows do not change",
+  "Total equals the reported contrast in results.json within 1e-9"
+ ],
+ "reporting": "Report both orderings for level 4 and all target IDs for both families, whatever their sign or size. Any manuscript statement must describe the result as a post hoc decomposition conditional on the fitted models.",
+ "stop_conditions": "If any check fails, report the failure and do not use the numbers in the manuscript."
+}

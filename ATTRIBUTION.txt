@@ -1,0 +1,15 @@
+Games and original telemetry: Field Day Lab, University of Wisconsin–Madison, through Open Game Data.
+Jo Wilder: https://fielddaylab.wisc.edu/play/jowilder/
+Aqualab: https://fielddaylab.wisc.edu/play/aqualab/
+Lakeland: https://fielddaylab.wisc.edu/play/lakeland/
+Open Game Data: https://opengamedata.fielddaylab.wisc.edu/
+
+Historical source repositories: fielddaylab/jowilder, fielddaylab/wake, fielddaylab/lakeland, and opengamedata/ogd-core. Exact revisions and per-file source URLs are listed in provenance/downloads.json. Upstream code is referenced as external evidence and is not redistributed here.
+
+The Learning Agency Lab Jo Wilder derivative, 2024, version 1: https://www.kaggle.com/datasets/julesking/tla-lab-jo-wilder-dataset (CC BY 4.0). This license does not govern the separate original Open Game Data releases or their source repositories.
+
+Shadowspect: MIT Education Arcade; telemetry through Open Game Data (https://opengamedata.fielddaylab.wisc.edu/; ogd-core README states CC0 1.0 for the data). Archive URLs are listed in provenance/shadowspect-archives.json; no raw archive is distributed.
+
+Alien Rescue: University of Texas at Austin. Data: Liu et al., Mendeley Data, doi:10.17632/mkcc46knth.1, version 1 (CC BY 4.0); data article: Data in Brief, doi:10.1016/j.dib.2019.104965. File URLs are listed in provenance/alienrescue-files.json; no raw file is distributed.
+
+Original input attribution and terms remain applicable to all third-party materials. Author-written code in this repository is released under the MIT License (see LICENSE).

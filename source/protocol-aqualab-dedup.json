@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-10-23T15:35:10.700407+00:00",
+  "status": "declared before new confirmation outcomes; final code freeze follows development checks",
+  "sensitivity_months": [
+    "202605",
+    "202606"
+  ],
+  "sensitivity_scope": "post-test whole-row deduplication ablation; preserve original frozen outputs",
+  "confirmation_month": "202608",
+  "selection_rule": "Latest uninspected release after June in refreshed official usage metadata with at least 1000 sessions",
+  "metadata_sessions": 1436,
+  "raw_outcomes_inspected": false,
+  "deduplication": "Within release, remove repeated rows only when every parsed TSV field value is identical, without JSON/time/text normalization. Keep first occurrence. Remaining duplicate/noninteger sequence indices quarantine the session.",
+  "constant_components": [
+    "frozen audit core",
+    "recorded-episode lifecycle",
+    "first rejection versus completion target",
+    "prefix feature definitions",
+    "observed/unresolved outcome policy"
+  ],
+  "confirmation_split": "Exclude session IDs and stable nonempty save identities seen in either May or June. Preserve missing save identity as session fallback. Mixed identity remains excluded.",
+  "comparison": "Original strict unique-index policy versus exact-row deduplication; compare restored coverage, unchanged shared units, outcome distributions and unknown rates. No predictive training.",
+  "metrics": [
+    "raw versus retained events and begin records",
+    "quarantined sessions and begin records",
+    "eligible and restored episodes",
+    "shared cohort label/feature equality",
+    "observed rejection/completion/unresolved fractions by all, old, restored cohorts",
+    "session-bootstrap percentile95 restored-minus-old rates, 2000 draws seed20261029; descriptive selection sensitivity, not a causal treatment effect"
+  ],
+  "semantics": "Inspect fixed historical game scripts, logger and service call paths; attempt source-linked argument identity and expected-fact evidence using observed script identifiers. Preserve unbound deployments and ambiguous mappings; do not upgrade the operational target to mastery or first-attempt accuracy.",
+  "freeze": "Freeze runner, verifier, semantic extraction and source snapshots before August outcome scan; after-test changes, if any, must be identified and retained.",
+  "metadata_sha256": {
+    "cache/ogd-aqualab-confirmation-monthly-usage.json": "5684c601b55ddf33b8332c8dbd347d7f369d4e11170c7b196d73c4803a6807f0",
+    "cache/ogd-aqualab-202608-file-info.json": "8e0b25382aef84a93b3c57ad7cd465719fb55fa4f925a935cd7d064edd666a2e"
+  }
+}

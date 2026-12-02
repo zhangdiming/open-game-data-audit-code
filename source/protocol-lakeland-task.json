@@ -1,0 +1,16 @@
+{
+  "source_revision": "f5cafbf06d4c371f67620d9f20ef70170a15dc74",
+  "release_roles": {"202508": "development", "202601": "confirmation"},
+  "primary_task": "At the recorded selection boundary, characterize the validity flag of the first subsequent recorded placement within the selection segment",
+  "segment": "selectbuy begins a segment; next selectbuy, cancelbuy, startgame, endgame, reset or observed session end terminates it. First buy is retained even if its flag is missing. A different purchase type makes the linked label unknown and task mapping conflicted.",
+  "feature_boundary": "Placement: exclusive cutoff selection_position+1, counting the selection event category but no payload fields. Affordability audit: exclusive cutoff selection_position, excluding the target-bearing record.",
+  "secondary_task": "Check selectbuy.success against the historical source predicate curr_money >= cost when both values are finite numeric and log_version is 20. This is a conditional source consistency check, not independent educational correctness.",
+  "semantics": {"selectbuy.success": "affordability at selection", "buy.success": "placement_valid before confirm_buy and purchase mutation", "actual_purchase_completion": "unknown from success alone"},
+  "ordering": "Exported index is documented session_n; exact full parsed-row duplicates removed; nonidentical rows sharing an index or missing indices quarantine the session. Sort unique indices, preserve gaps as observed-log gaps.",
+  "identity": "Compare hashed persistent_session_id browser-cookie tokens and exported user_id tokens. Exclude any confirmation session sharing a known token or session ID with development, and sessions with multiple tokens of the same kind. These are not verified people.",
+  "unresolved": "No first buy produces a missing label. Missing flags remain missing; no conversion to failure. An incomplete physical board prevents an independent placement reference. Deployed source binding remains unknown.",
+  "comparison": "Fixed core versus native Pandera checks on identical normalized facts, plus separate raw interval replay. Cross-event equality of two success fields is a semantic diagnostic, not an alleged bug in a published baseline.",
+  "metrics": ["Raw sessions/events and all exclusions", "Resolved/missing targets by family", "Per-property supported/violated/unknown states", "Selection versus first-placement flag disagreement", "First invalid placement followed by valid placement in the same segment", "Independent interval/feature replay error", "Native-validator state agreement"],
+  "statistical_scope": "Descriptive complete-release counts. No participant efficiency comparison, no learner-level confidence interval, no selection for significant effects.",
+  "source_witnesses": ["logging.js: select_buy, buy_item, buy_data", "board.js: placement_valid and click ordering", "ui.js: select and confirm_buy", "simplelog.js: session_n and persistent_session_id", "export README: index definition and release schema"]
+}

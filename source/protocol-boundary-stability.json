@@ -1,0 +1,47 @@
+{
+  "created_on": "2026-10-23",
+  "status_at_creation": "Specified after the Section16 monthly results, before constructing capped features or running these resamples; exploratory mechanism and stability analysis",
+  "upstream_protocol": "source/protocol-monthly-validation.json",
+  "fixed_population": "Same September training rows and October test rows as the completed monthly prediction experiment; exclude every test session ID present in the September raw population",
+  "target": "First recorded explicit feedback command success, unchanged",
+  "ablation": {
+    "name": "capped_checkpoint",
+    "included_record_count": "min(checkpoint_position + 1, first_question_trigger_position)",
+    "implementation": "Select the already verified checkpoint or strict pre-command feature snapshot according to this minimum; retain all 35 numeric columns and 19 question one-hot columns",
+    "mechanism": "Remove events at and after the current question command when the checkpoint occurs later, while leaving earlier checkpoint features unchanged",
+    "contrast": "Retrained capped-checkpoint versus original checkpoint under identical full model configurations and identical samples",
+    "limits": ["Removes the entire post-command interval, not only explicit feedback events", "Changes shared-model training, so unchanged-question predictions can also change", "This is an information-availability intervention, not a causal intervention on player behavior"],
+    "checks": ["Capped feature counts end no later than trigger and strictly before first feedback", "Every numeric feature equals its selected verified snapshot", "Report changed rows and unchanged rows by question and month", "New capped fits must use the same complete LR and LightGBM parameters as upstream"]
+  },
+  "reference_fits": "Reuse the four original full-data prefix/checkpoint fits and their predictions; fit two additional full-data capped models",
+  "training_stability": {
+    "unit": "September eligible session",
+    "replicates": 100,
+    "seed": 20261024,
+    "sampling": "Draw the original number of eligible training sessions with replacement; include every row of each sampled session with its multiplicity. Materialize repeated rows rather than using sample weights.",
+    "order": "Preserve the original training-row order, repeating each row according to its session multiplicity",
+    "paired": "Use identical session multiplicities for all six model/window configurations within a replicate",
+    "fits_per_replicate": "LR and LightGBM, each at prefix, checkpoint and capped-checkpoint; fixed hyperparameters and estimator seeds",
+    "prior": "Re-estimate Beta(1,1) question priors from each resampled training set",
+    "standardization": "Refit LR numeric scaler on each materialized bootstrap training sample",
+    "test": "Evaluate every fit on all 6970 fixed test rows; do not use bootstrap stability to choose a model or feature set"
+  },
+  "uncertainty": {
+    "primary_metric": "Equal-question mean Brier",
+    "groups": {"all": "q0..q18", "level4": "q0..q3", "level12": "q4..q13", "level22": "q14..q18"},
+    "training_only": "Report all 100 paired full-test score differences, percentile 2.5/97.5 range and sign counts; describes empirical training-sample stability conditional on this test set",
+    "joint_train_test": "For each training replicate draw 20 independent test-session bootstrap samples, paired across methods; 2000 evaluations built from 100 fitted training replicates",
+    "test_seed": 20261025,
+    "interpretation": "Pointwise percentile bootstrap ranges; only 100 distinct training resamples, fixed hyperparameters, no multiplicity adjustment, no new blind test"
+  },
+  "contrasts": [
+    ["capped_checkpoint_logistic_regression", "checkpoint_logistic_regression"],
+    ["capped_checkpoint_lightgbm", "checkpoint_lightgbm"],
+    ["prefix_logistic_regression", "checkpoint_logistic_regression"],
+    ["prefix_lightgbm", "checkpoint_lightgbm"],
+    ["prefix_logistic_regression", "question_prior"],
+    ["prefix_lightgbm", "question_prior"]
+  ],
+  "preservation": "Retain original results, new full-data models, all bootstrap predictions, session multiplicities, fit receipts, complete configurations and hashes; do not serialize all 600 bootstrap models",
+  "verification": "Reload both new full-data models; independently recompute scores and ranges; reconstruct replicates 0 and 99 and refit all six configurations to verify saved predictions without selecting a favorable replicate"
+}

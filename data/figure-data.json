@@ -1,0 +1,159 @@
+{
+  "jowilder": {
+    "n": 20608,
+    "checks": {
+      "feature_availability": {
+        "supported": 20430,
+        "unknown": 178
+      },
+      "pre_outcome_timing": {
+        "violated": 6438,
+        "supported": 13945,
+        "unknown": 225
+      },
+      "target_agreement": {
+        "supported": 20269,
+        "violated": 247,
+        "unknown": 92
+      },
+      "deployment_version": {
+        "unknown": 20608
+      }
+    },
+    "brier": {
+      "question_prior": 0.19172455532815166,
+      "prefix_logistic_regression": 0.1784214052565499,
+      "prefix_lightgbm": 0.17467234454142244,
+      "checkpoint_logistic_regression": 0.17956577422312603,
+      "checkpoint_lightgbm": 0.17005617026392056,
+      "capped_checkpoint_logistic_regression": 0.18018408813328757,
+      "capped_checkpoint_lightgbm": 0.17719474086117137
+    },
+    "primary_contrast": {
+      "left": "capped_checkpoint_lightgbm",
+      "right": "checkpoint_lightgbm",
+      "role": "primary",
+      "group": "all",
+      "primary_difference": 0.007138570597250815,
+      "training_negative": 0,
+      "training_positive": 100,
+      "training_only_percentile95": [
+        0.0067734402907860085,
+        0.007917231788221428
+      ],
+      "joint_percentile95": [
+        0.006385891059374963,
+        0.008338599008281248
+      ]
+    }
+  },
+  "aqualab": {
+    "june_cohorts": {
+      "old": {
+        "sessions": 1214,
+        "episodes": 6454,
+        "rejection": 720,
+        "completion": 4048,
+        "unresolved": 1686,
+        "rates": {
+          "rejection_fraction_all": 0.11155872327238922,
+          "completion_fraction_all": 0.6272079330647661,
+          "unresolved_fraction_all": 0.26123334366284473,
+          "rejection_fraction_resolved": 0.15100671140939598
+        }
+      },
+      "restored": {
+        "sessions": 285,
+        "episodes": 2427,
+        "rejection": 370,
+        "completion": 1509,
+        "unresolved": 548,
+        "rates": {
+          "rejection_fraction_all": 0.15245158632056036,
+          "completion_fraction_all": 0.6217552533992583,
+          "unresolved_fraction_all": 0.2257931602801813,
+          "rejection_fraction_resolved": 0.19691325172964344
+        }
+      },
+      "combined": {
+        "sessions": 1499,
+        "episodes": 8881,
+        "rejection": 1090,
+        "completion": 5557,
+        "unresolved": 2234,
+        "rates": {
+          "rejection_fraction_all": 0.12273392635964418,
+          "completion_fraction_all": 0.6257178245693052,
+          "unresolved_fraction_all": 0.25154824907105056,
+          "rejection_fraction_resolved": 0.16398375206860238
+        }
+      }
+    },
+    "june_difference": {
+      "point": 0.040892863048171135,
+      "percentile95": [
+        0.018920089448711857,
+        0.06232088164581017
+      ],
+      "valid_draws": 2000
+    },
+    "feedback": {
+      "202605": {
+        "first_rejection": 1478,
+        "later_completion": 844,
+        "unique_candidate": 10861,
+        "ambiguous": 906,
+        "no_candidate": 1669,
+        "episodes": 13436
+      },
+      "202606": {
+        "first_rejection": 1090,
+        "later_completion": 608,
+        "unique_candidate": 7061,
+        "ambiguous": 573,
+        "no_candidate": 1247,
+        "episodes": 8881
+      },
+      "202608": {
+        "first_rejection": 267,
+        "later_completion": 153,
+        "unique_candidate": 2303,
+        "ambiguous": 177,
+        "no_candidate": 396,
+        "episodes": 2876
+      }
+    }
+  },
+  "lakeland": {
+    "metrics": {
+      "units": 84173,
+      "positive": 77150,
+      "selection_flag_differs_from_placement": 3624,
+      "rejected_then_valid": 1900,
+      "first_buy_type_mismatch": 0,
+      "selection_flag_false_then_valid_placement": 1023,
+      "unresolved": 4259,
+      "negative": 2764
+    },
+    "paired_matrix": [
+      [
+        163,
+        1023
+      ],
+      [
+        2601,
+        76127
+      ]
+    ]
+  },
+  "source_sha256": {
+    "build/transfer-validation/jowilder/202402/contract-audit.json": "dc679ad45720c72bfb87f8f571e1fe6f73554170f9b7db9e6e30641b89f87168",
+    "build/transfer-validation/jowilder/prediction/results.json": "5fdfdf11214423a737cf4422235b8033f768423b6b677b00dc88692c333006ea",
+    "build/dedup-validation/comparison-202606.json": "80ea12ec6405e14e64af4098b1a637fb98e06b9d967c0c2cd24b870d2bc6f370",
+    "build/dedup-validation/production-branch/202605.json": "8bac0f06f221b944a213abc25ff12a4e3655a397d38075c6c9fc6a3d09ae3ecb",
+    "build/dedup-validation/production-branch/202606.json": "1657078ebdb46af29adcbf9790eba3773ac1cccae46e809946716eef88edbb79",
+    "build/dedup-validation/production-branch/202608.json": "97c196d0d7e719d7711a449b7707e4fe700d5c18b7adda6e927760ff67ea7b39",
+    "build/third-game/202601/audit.json": "7032e3ab607d065d0fc650c5316ddc1cad5fee126e071ffb4cd9d9b7ef996c5a",
+    "build/third-game/202601/episodes.jsonl": "b28c5960853ddfc9ca6dc022aec1d95f5338aae7525b203b32c79da0f64583a2"
+  }
+}

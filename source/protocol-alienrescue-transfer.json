@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "game": "Alien Rescue",
+  "study": "E5",
+  "purpose": "Prospective transfer to a release outside the Open Game Data export stack: test whether evidence-level and hazard predictions written from public documentation before any file is downloaded hold on the release",
+  "selection": {
+    "searched": "2026-10-30, public web search and repository APIs, queries without manuscript text",
+    "eligibility": [
+      "educational or serious game with learner telemetry",
+      "not exported through Open Game Data or derived from an Open Game Data export",
+      "event-level records with timestamps and a learner identifier, not pre-aggregated sequences",
+      "a recorded outcome per learner, task or attempt",
+      "downloadable without an account, agreement or request",
+      "license permits research use and publication of derived results",
+      "at least 100 learners"
+    ],
+    "candidates": {
+      "Alien Rescue, Mendeley Data 10.17632/mkcc46knth.1 (CC BY 4.0)": "eligible",
+      "Pair-programming escape room, Zenodo 14627346 (CC BY-ND 4.0)": "excluded: events are minute-binned episodes in SPELL format (22,083 bytes), not telemetry",
+      "Procedural biotechnology virtual lab, Mendeley p8whjnrc69 (CC BY-NC 3.0)": "excluded: a virtual laboratory, and logs are pre-coded action sequences",
+      "ES-KT-24 (stated CC BY-NC 4.0)": "excluded: no public release found",
+      "WarehouseGame, Zenodo 20629260 (CC BY 4.0)": "excluded: per-participant aggregates from 67 participants",
+      "2019 Data Science Bowl and its mirrors": "excluded: competition-use-only terms (build/dsb2019/terms-check.json)",
+      "From Here to There! (OSF)": "excluded: data-sharing agreement required",
+      "PSLC DataShop game datasets": "excluded: account required"
+    },
+    "result": "Alien Rescue is the only eligible candidate; it is selected before any of its files is downloaded"
+  },
+  "independence": "The protocol author designed and ran the earlier audits and the Shadowspect transfer and knows their results. Before this protocol was frozen, no Alien Rescue file was downloaded or opened; only the documentation in the manifest and the Mendeley file listing (four file names and sizes) were read. No analysis of these data other than the data article was read.",
+  "documentation": {
+    "manifest": "cache/alienrescue-docs/docs-manifest.json",
+    "facts_used": [
+      "Four CSV files: Log_Raw.csv (8,731,755 bytes), Duration_Charateristics.csv (13,048 bytes), Gates.csv (410,861 bytes), Consoles.csv (502,584 bytes)",
+      "Log_Raw.csv has five columns; the article names four: player action (Click, Open, Close, Select, Add, Create, Edit, Change), timestamp (example 'Wednesday, November 29, 2017 10:35 a.m.'), tool and player ID (assigned randomly by computer, example 0eMO7JyKimSMtLXKqCv9c6q9PcI2); 85,194 actions",
+      "Table 1 lists 10 tools; the tenth row is 'Message Tool / Problem Solution Form': reading background messages and the Solution Form for submitting planet recommendations and rationale for review by teachers",
+      "Duration_Charateristics.csv: filtered data for 159 players with time spent on each of the 10 tools, Gender, MC_Average, solution_score (0 to 7) and six goal-orientation scores; no player ID is listed for this file, while it is listed for the other three",
+      "Gates.csv: gate access, timestamps and player ID, 4,460 actions, four columns; Consoles.csv: Open and Close, timestamps, console and player ID, 5,916 actions",
+      "159 undergraduates, laboratory setting, one session of up to 60 minutes, task: find the home planet for one alien (Jakala-Tay); at the end of the playthrough participants submitted home solutions; 'solution scores and activity logs in AR were collected during the problem-solving processes'",
+      "Data format stated as raw, analyzed and filtered; no scoring rubric, version field, time zone or logging specification is published with the data",
+      "The game site lists a WebGL online version from 2017; the data article's timestamp example is from November 2017"
+    ]
+  },
+  "files": {
+    "source": "https://data.mendeley.com/public-files/datasets/mkcc46knth/files/<file id>/file_downloaded, ids from the Mendeley record in the manifest",
+    "store": "cache/alienrescue/ (a new directory holding data only); read with python3 -I by scripts outside it",
+    "record": "build/alienrescue/files.json with sha256 and bytes"
+  },
+  "split": {
+    "rule": "A log player ID belongs to the development split when the first hexadecimal digit of SHA-256 of the ID string is 0, 1 or 2; every other ID is in the confirmation split",
+    "stage_1_reading": "Stage 1 streams Log_Raw.csv, Gates.csv and Consoles.csv and drops confirmation rows before any other processing. From Duration_Charateristics.csv it reads the header only, unless a header names a player identifier, in which case it reads development rows only",
+    "outcome_table_without_identifier": "If the outcome table has no player identifier, its rows are read only in stage 2 and the table-level checks use all rows"
+  },
+  "core": "source/transfer_audit_core.py",
+  "core_sha256": "020fee69f37d9a2d33289dd313f50305ddd33b10ef431a3dd8ef536626cb0400",
+  "stages": [
+    "Stage 0: freeze this protocol, the documentation manifest and the core hash before any data file is downloaded",
+    "Stage 1: download the four files with hashes; read development rows as specified; write the adapter and an independent pandas replay; record every adapter decision forced by the data",
+    "Stage 2: freeze core, adapter, replay, scorer, protocol and file hashes; then read the confirmation split and the outcome table and score every prediction"
+  ],
+  "task_contract": {
+    "unit": "One confirmation log player (Log_Raw.csv), target_id 'jakala_tay_solution'",
+    "order": "Whole-row duplicates are removed first and counted. Observed order is file order within a player; timestamp order is compared and reported, not used to reorder. Timestamps have minute resolution, so order within a minute rests on file order alone",
+    "solution_writing": "Events of the Message Tool / Problem Solution Form tool whose action creates or changes content (the adapter fixes the tool value and the action set from development data and the documented vocabulary)",
+    "cutoff": "Position of the first solution-writing event (exclusive); null when the player has none",
+    "outcome_position": "Position of the last solution-writing event, the latest logged point at which the scored solution can have been written; null when the player has none",
+    "label": "solution_score of the outcome-table row linked to the player through a shared identifier; null when no link exists",
+    "candidate_label": "the same solution_score",
+    "target_reference": "none: no rubric or scoring source is published, so target agreement is unknown",
+    "task_mapping": "target_id against the alien named by the solution-writing events, when a logged field names it",
+    "eligibility": "declared eligible when the player is in the published table; the filtering rule for the 159 players is not published, so no reference eligibility exists",
+    "features": "transfer_audit_core.PrefixAccumulator over the 10 documented tools, events before the cutoff",
+    "deployment": "no version field; reference revision absent",
+    "identity": "player IDs are hashed in every output; Gender, metacognition and goal-orientation values are never read into outputs"
+  },
+  "presence_criterion": "A hazard is present when at least 10 units or events show it and they are at least 0.1 percent of the relevant denominator (unchanged from the Shadowspect transfer)",
+  "prediction_classes": {
+    "structural": "follows from this protocol's construction or from the absence of any documented field that could supply the evidence",
+    "documented": "restates an explicit statement of the documentation; fails only if the release contradicts it",
+    "inferred": "goes beyond what the documentation states"
+  },
+  "predictions": {
+    "levels": {
+      "schema": {"prediction": "supported for all units", "class": "structural"},
+      "feature_availability": {"prediction": "no unit violated", "class": "structural"},
+      "pre_outcome_timing": {"prediction": "supported for at least 95 percent of units", "class": "inferred", "rationale": "the action vocabulary separates writing (Add, Create, Edit, Change) from reading, and nearly every participant submitted a solution"},
+      "target_agreement": {"prediction": "unknown for all units", "class": "structural"},
+      "missingness": {"prediction": "unknown for at least 95 percent of units", "class": "inferred", "depends_on": ["J_outcome_link", "pre_outcome_timing"], "rationale": "solution writing is observed, but no label can be attached without a shared identifier"},
+      "task_mapping": {"prediction": "unknown for all units", "class": "inferred", "rationale": "no documented field names the alien; the fifth Log_Raw column is undocumented"},
+      "online_eligibility": {"prediction": "unknown for all units", "class": "structural"},
+      "deployment_version": {"prediction": "unknown for all units", "class": "structural"}
+    },
+    "J_outcome_link": {"prediction": "absent: the outcome table shares no identifier with the log", "class": "inferred", "check": "the outcome table has no column whose values match log player IDs for at least 10 rows", "rationale": "the article lists a player ID for the three log files but not for this table, and the log IDs are assigned by the computer"},
+    "hazards": {
+      "H1_boundary_position": {"prediction": "present", "class": "documented", "check": "outcome-table rows whose Message Tool / Problem Solution Form duration is greater than 0", "denominator": "outcome-table rows: confirmation rows when a shared identifier exists, all rows otherwise", "rationale": "the only player-level features published with the outcome are session-long tool durations, and one tool is where the outcome is written"},
+      "H2_H3_answer_or_success_field": {"prediction": "absent", "class": "inferred", "check": "confirmation events whose action, tool or fifth-column value contains correct, score, feedback, success, submit, complete or grade, case-insensitive", "denominator": "confirmation events", "rationale": "teachers review solutions outside the logged tools"},
+      "H4_several_outcomes_in_unit": {"prediction": "present", "class": "inferred", "check": "units in which two solution-writing events are separated by at least one event of another tool", "denominator": "units with any solution-writing event", "rationale": "the published score refers to one submission while the form can be revisited"},
+      "H5_population_observation_policy": {"prediction": "present", "class": "inferred", "check": "absolute difference between the number of distinct log player IDs and the number of outcome-table rows; whole-row duplicates are reported separately", "denominator": "distinct log player IDs", "rationale": "the table is described as filtered and its rule is not published"},
+      "H6_order_evidence": {"prediction": "absent", "class": "inferred", "check": "confirmation players with a timestamp decrease between consecutive rows in file order", "denominator": "confirmation players", "rationale": "a laboratory session on one machine per player; exported rows are expected in logging order"},
+      "H7_release_departs_from_documentation": {"prediction": "absent", "class": "documented", "check": "confirmation events whose action is outside the 8 documented values, whose timestamp does not parse with the documented format, or whose tool is outside the 10 documented tools after the stage-1 name mapping", "denominator": "confirmation events"}
+    },
+    "auxiliary_descriptions": [
+      "consecutive same-player rows sharing a minute, and units whose cutoff event shares its minute with an earlier event of another tool",
+      "distinct values of the undocumented fifth Log_Raw column, by count only",
+      "overlap of Consoles.csv and Gates.csv events with Log_Raw.csv events at minute resolution",
+      "distribution of solution_score and of session length, aggregated"
+    ]
+  },
+  "scoring": "Each level, J and hazard prediction is scored hit or miss on the confirmation split. Hits are reported by class. All misses are listed. Hazards outside the list are reported as list extensions with counts. Any analysis decided after scoring is labeled post hoc.",
+  "outputs": ["File hashes", "Adapter decisions forced by development data", "Confirmation unit counts and property states", "Prediction scorecard by class", "Independent replay agreement"],
+  "stopping_rule": "Report the confirmation split regardless of direction. Stop only if Log_Raw.csv cannot be parsed into players, tools and actions from the development rows; record that and do not change data set, split or criteria after seeing outcomes.",
+  "claims_excluded": ["Adaptation cost or effort of independent analysts", "Correctness of solutions or learning", "Deployed revision of the game", "Identity of persons behind player IDs", "Generality beyond this release"]
+}

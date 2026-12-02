@@ -1,0 +1,16 @@
+{
+  "purpose": "Separate task-evidence contribution from generic validator expressivity",
+  "design": "Retrospective complete-artifact comparison; existing outcomes were already inspected. This is not a new held-out confirmation or a detection-accuracy benchmark.",
+  "inputs": ["build/transfer-validation/jowilder/202402/contract-records.jsonl", "build/dedup-validation/exact/202608/contract-records.jsonl"],
+  "units": "All stored evaluation unit-window records. Jo Wilder repeats the same task across three windows; do not treat them as independent samples.",
+  "implementation": "Pandera 0.34.0 pandas backend, native DataFrameSchema and Check, lazy validation, no subsampling",
+  "configurations": {
+    "structural": "Explicit type/domain/required-column/composite-uniqueness checks; nullable fields retain unknown observations. A configured schema baseline, not Pandera's maximal capability.",
+    "availability": "Structural checks plus feature_latest_available < exclusive cutoff when provenance is complete. An information-availability rule, not a reproduction of Feast.",
+    "timing": "Add cutoff <= outcome_position when a pre-outcome claim is made and the positions are observed.",
+    "source_informed": "Same normalized observations and evidence supplied to native custom Pandera checks for all seven non-schema predicates; a documented external wrapper records unknown/not-applicable separately. Do not attribute the wrapper or source reconstruction to Pandera itself."
+  },
+  "controls": ["No changes to frozen core, adapters, source maps or old results", "Same input records in all configurations", "Native predicate failures independently compared with saved core verdicts", "Unknown is never counted as supported", "Removing task/source fields is an evidence ablation, not a weak replacement for a published method", "Publish equality of custom generic checks and the core if observed"],
+  "outputs": ["Per-rule state counts and disagreement count", "Natural timing violations passing availability checks", "Target disagreements outside timing violations", "Aqualab semantic coverage and first-rejection/later-completion witnesses", "Closest-work capability table with primary sources"],
+  "claims_excluded": ["New universal constraint engine", "Superiority over arbitrary user-defined data checks", "Detection precision/recall against independent ground truth", "Automatic recovery of deployed source version", "Learning gains or true first-attempt correctness", "A third independent game or measured authoring-effort savings"]
+}

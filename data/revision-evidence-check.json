@@ -1,0 +1,1017 @@
+{
+  "status": "passed",
+  "scope": "Derived manuscript tables and illustrative witnesses from unchanged saved results; no model refitting",
+  "chapters": [
+    {
+      "group": "level4",
+      "target_ids": 4,
+      "rows": 6409,
+      "changed_windows": 6408,
+      "checkpoint_brier": 0.08954087131512756,
+      "capped_brier": 0.12428396054173602,
+      "difference": 0.03474308922660846,
+      "ci_low": 0.031528431172919875,
+      "ci_high": 0.03746539177408951
+    },
+    {
+      "group": "level12",
+      "target_ids": 10,
+      "rows": 11105,
+      "changed_windows": 0,
+      "checkpoint_brier": 0.1980301372321695,
+      "capped_brier": 0.19705696161737685,
+      "difference": -0.000973175614792654,
+      "ci_low": -0.0015254544389004712,
+      "ci_high": 0.0009509911574707007
+    },
+    {
+      "group": "level22",
+      "target_ids": 5,
+      "rows": 2695,
+      "changed_windows": 0,
+      "checkpoint_brier": 0.178520475486457,
+      "capped_brier": 0.17979892360430874,
+      "difference": 0.0012784481178517437,
+      "ci_low": -0.0008610723802839379,
+      "ci_high": 0.0023387075437709334
+    }
+  ],
+  "weighted_overall_difference": 0.007138570597250843,
+  "cohort": {
+    "202401": {
+      "eligible_rows_before_exclusion": 22101,
+      "rows_removed": 0,
+      "sessions_removed": 0,
+      "rows": 22101,
+      "sessions": 2684,
+      "capped_rows_changed": 6846,
+      "observed_questions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "exclusion_basis": "all prior inspected session IDs and additionally all January sessions on test side"
+    },
+    "202402": {
+      "eligible_rows_before_exclusion": 20383,
+      "rows_removed": 174,
+      "sessions_removed": 16,
+      "rows": 20209,
+      "sessions": 2455,
+      "capped_rows_changed": 6408,
+      "observed_questions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "exclusion_basis": "all prior inspected session IDs and additionally all January sessions on test side"
+    }
+  },
+  "candidate_reference_pairs": 20516,
+  "conflicts_by_question": {
+    "10": 179,
+    "12": 1,
+    "16": 66,
+    "17": 1
+  },
+  "exact_vs_append_feedback_label_disagreements": 0,
+  "cumulative_checkpoint_states": [
+    {
+      "supported": 20608
+    },
+    {
+      "supported": 20430,
+      "unknown": 178
+    },
+    {
+      "violated": 6438,
+      "supported": 13945,
+      "unknown": 225
+    },
+    {
+      "violated": 6685,
+      "unknown": 13923
+    }
+  ],
+  "checkpoint_timing_by_level": {
+    "level12/supported": 11214,
+    "level12/unknown": 35,
+    "level22/supported": 2730,
+    "level22/unknown": 12,
+    "level4/supported": 1,
+    "level4/unknown": 178,
+    "level4/violated": 6438
+  },
+  "violation_stratum_sources": {
+    "pre_outcome_timing": 6438,
+    "target_agreement": 247
+  },
+  "window_contrasts_and_prior_gains": {
+    "all/lightgbm": {
+      "capped_minus_checkpoint": 0.007138570597250815,
+      "joint_percentile95": [
+        0.006385891059374963,
+        0.008338599008281248
+      ],
+      "training_positive": 100,
+      "checkpoint_gain": 0.021668385064231105,
+      "capped_gain": 0.01452981446698029,
+      "gain_ratio": 1.4913050069203269,
+      "gain_ratio_percentile95": [
+        1.4389173261502186,
+        1.7262856595856648
+      ],
+      "prefix_gain": 0.01705221078672922,
+      "prefix_gain_ratio": 1.270708258022144,
+      "prefix_gain_ratio_percentile95": [
+        1.2084781095510917,
+        1.4677697678351134
+      ]
+    },
+    "all/logistic_regression": {
+      "capped_minus_checkpoint": 0.0006183139101615387,
+      "joint_percentile95": [
+        -0.00023781297821593299,
+        0.0012617934861941667
+      ],
+      "training_positive": 100,
+      "checkpoint_gain": 0.012158781105025634,
+      "capped_gain": 0.011540467194864096,
+      "gain_ratio": 1.0535778924476047,
+      "gain_ratio_percentile95": [
+        0.9793630313242346,
+        1.116898997485591
+      ],
+      "prefix_gain_ratio": 0.9139775947488545,
+      "prefix_gain_ratio_percentile95": [
+        0.8133885382300039,
+        0.9921078737839546
+      ]
+    },
+    "level4/lightgbm": {
+      "capped_minus_checkpoint": 0.03474308922660846,
+      "joint_percentile95": [
+        0.031528431172919875,
+        0.03746539177408951
+      ],
+      "training_positive": 100,
+      "checkpoint_gain": 0.04738156609649419,
+      "capped_gain": 0.012638476869885729,
+      "gain_ratio": 3.748993378260033,
+      "gain_ratio_percentile95": [
+        3.272984455042742,
+        4.800133219247246
+      ],
+      "prefix_gain": 0.012093164848434257,
+      "prefix_gain_ratio": 3.918045167690643,
+      "prefix_gain_ratio_percentile95": [
+        3.3331729876177913,
+        4.886374780871904
+      ]
+    },
+    "level4/logistic_regression": {
+      "capped_minus_checkpoint": 0.007715990550207469,
+      "joint_percentile95": [
+        0.0065551866648025595,
+        0.009319037269146822
+      ],
+      "training_positive": 100,
+      "checkpoint_gain": 0.016724195203048714,
+      "capped_gain": 0.009008204652841245,
+      "gain_ratio": 1.856551427012018,
+      "gain_ratio_percentile95": [
+        1.660283498053246,
+        2.1489934497505656
+      ],
+      "prefix_gain_ratio": 1.5562976140987954,
+      "prefix_gain_ratio_percentile95": [
+        1.420918576348995,
+        1.7933299291759481
+      ]
+    },
+    "level12/lightgbm": {
+      "capped_minus_checkpoint": -0.000973175614792654,
+      "joint_percentile95": [
+        -0.0015254544389004712,
+        0.0009509911574707007
+      ],
+      "training_positive": 30,
+      "checkpoint_gain": 0.018269919378505473,
+      "capped_gain": 0.019243094993298127,
+      "gain_ratio": 0.9494272820909742,
+      "gain_ratio_percentile95": [
+        0.9142422612577469,
+        1.0565803480665967
+      ],
+      "prefix_gain_ratio": 0.7600747072726105,
+      "prefix_gain_ratio_percentile95": [
+        0.6706906829569115,
+        0.8714634703130852
+      ]
+    },
+    "level12/logistic_regression": {
+      "capped_minus_checkpoint": -9.002356752579876e-06,
+      "joint_percentile95": [
+        -0.0008458937583603624,
+        0.0006142729373683568
+      ],
+      "training_positive": 26,
+      "checkpoint_gain": 0.01567801487297188,
+      "capped_gain": 0.01568701722972446,
+      "gain_ratio": 0.9994261269289918,
+      "gain_ratio_percentile95": [
+        0.942979052295379,
+        1.0410589908150125
+      ]
+    },
+    "level22/lightgbm": {
+      "capped_minus_checkpoint": 0.0012784481178517437,
+      "joint_percentile95": [
+        -0.0008610723802839379,
+        0.0023387075437709334
+      ],
+      "training_positive": 90,
+      "checkpoint_gain": 0.007894771609872148,
+      "capped_gain": 0.006616323492020404,
+      "gain_ratio": 1.1932263619506531,
+      "gain_ratio_percentile95": [
+        0.7303764761185523,
+        2.2814510617416546
+      ],
+      "prefix_gain_ratio": 1.1198480725059847,
+      "prefix_gain_ratio_percentile95": [
+        -0.6642908467702001,
+        4.118264815533251
+      ]
+    },
+    "level22/logistic_regression": {
+      "capped_minus_checkpoint": -0.0038051948680468406,
+      "joint_percentile95": [
+        -0.007018943711827736,
+        -0.0015773225555348875
+      ],
+      "training_positive": 0,
+      "checkpoint_gain": 0.0014679822907149032,
+      "capped_gain": 0.005273177158761744,
+      "gain_ratio": 0.27838668159967855,
+      "gain_ratio_percentile95": [
+        -3.0779568152452446,
+        0.8187954357805755
+      ]
+    }
+  },
+  "conflict_rates_percent": {
+    "10": 16.3,
+    "16": 12.2,
+    "17": 0.2,
+    "12": 0.1
+  },
+  "property_state_tables": {
+    "jowilder_checkpoint": {
+      "states_svun": {
+        "schema": [
+          20608,
+          0,
+          0,
+          0
+        ],
+        "feature_availability": [
+          20430,
+          0,
+          178,
+          0
+        ],
+        "pre_outcome_timing": [
+          13945,
+          6438,
+          225,
+          0
+        ],
+        "target_agreement": [
+          20269,
+          247,
+          92,
+          0
+        ],
+        "missingness": [
+          20608,
+          0,
+          0,
+          0
+        ],
+        "task_mapping": [
+          20608,
+          0,
+          0,
+          0
+        ],
+        "online_eligibility": [
+          20429,
+          0,
+          179,
+          0
+        ],
+        "deployment_version": [
+          0,
+          0,
+          20608,
+          0
+        ]
+      },
+      "excluding_deployment": {
+        "violated": 6685,
+        "supported": 13694,
+        "unknown": 229
+      }
+    },
+    "aqualab_202608": {
+      "states_svun": {
+        "schema": [
+          2876,
+          0,
+          0,
+          0
+        ],
+        "feature_availability": [
+          2876,
+          0,
+          0,
+          0
+        ],
+        "pre_outcome_timing": [
+          2187,
+          0,
+          689,
+          0
+        ],
+        "target_agreement": [
+          0,
+          0,
+          2876,
+          0
+        ],
+        "missingness": [
+          2876,
+          0,
+          0,
+          0
+        ],
+        "task_mapping": [
+          2876,
+          0,
+          0,
+          0
+        ],
+        "online_eligibility": [
+          2876,
+          0,
+          0,
+          0
+        ],
+        "deployment_version": [
+          0,
+          0,
+          2876,
+          0
+        ]
+      },
+      "excluding_deployment": {
+        "unknown": 2876
+      }
+    },
+    "lakeland_affordability": {
+      "states_svun": {
+        "schema": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "feature_availability": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "pre_outcome_timing": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "target_agreement": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "missingness": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "task_mapping": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "online_eligibility": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "deployment_version": [
+          0,
+          0,
+          84173,
+          0
+        ]
+      },
+      "excluding_deployment": {
+        "supported": 84173
+      }
+    },
+    "lakeland_placement": {
+      "states_svun": {
+        "schema": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "feature_availability": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "pre_outcome_timing": [
+          79914,
+          0,
+          4259,
+          0
+        ],
+        "target_agreement": [
+          0,
+          0,
+          84173,
+          0
+        ],
+        "missingness": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "task_mapping": [
+          79914,
+          0,
+          4259,
+          0
+        ],
+        "online_eligibility": [
+          84173,
+          0,
+          0,
+          0
+        ],
+        "deployment_version": [
+          0,
+          0,
+          84173,
+          0
+        ]
+      },
+      "excluding_deployment": {
+        "unknown": 84173
+      }
+    }
+  },
+  "aqualab_composition": {
+    "202605": {
+      "restored_sessions": 11,
+      "restored_segments": 228,
+      "rejection_difference": {
+        "point": 0.026410097017225076,
+        "percentile95": [
+          -0.03510999793941229,
+          0.07826758724311597
+        ],
+        "valid_draws": 2000
+      }
+    },
+    "202606": {
+      "restored_sessions": 285,
+      "restored_segments": 2427,
+      "rejection_difference": {
+        "point": 0.040892863048171135,
+        "percentile95": [
+          0.018920089448711857,
+          0.06232088164581017
+        ],
+        "valid_draws": 2000
+      }
+    }
+  },
+  "revision3": {
+    "june_cohort_rates_percent": {
+      "rejection": [
+        11.16,
+        12.27
+      ],
+      "completion": [
+        62.72,
+        62.57
+      ]
+    },
+    "conflict_remainder_companion_equals_candidate": 101,
+    "placement_type_mismatch": {
+      "202508": 0,
+      "202601": 0
+    },
+    "kaggle_windows": {
+      "structure_0_4": {
+        "sessions": 23562,
+        "with_checkpoint": 23561,
+        "checkpoint_fqids": {
+          "chap1_finale_c": 23561
+        },
+        "multiple_checkpoints": 148,
+        "file_order_differs_from_index": 94,
+        "checkpoint_is_last_row": 22681,
+        "rows_after_first_checkpoint": 46722,
+        "empty_pre_window": 1,
+        "checkpoint_gap_ms": {
+          "n": 23560,
+          "median": 43848.5,
+          "q25": 32454.25,
+          "q75": 59489.5
+        },
+        "boundary_gap_ms": {
+          "n": 23562,
+          "median": 30472.5,
+          "q25": 21219.0,
+          "q75": 39553.25
+        },
+        "gap_auroc_short_gap_correct": {
+          "1": 0.6260385564001061,
+          "2": 0.6400462225277835,
+          "3": 0.6474141582846927
+        },
+        "gap_spearman_n_correct": -0.219296278885792,
+        "gap_median_by_n_correct": {
+          "0": 69737.5,
+          "1": 60034.0,
+          "2": 51076.0,
+          "3": 41187.0
+        }
+      },
+      "primary": [
+        [
+          0.0002,
+          -0.0001,
+          0.0005
+        ],
+        [
+          1.14,
+          0.95,
+          1.4
+        ]
+      ],
+      "duration_rf": [
+        [
+          0.0009,
+          0.0005,
+          0.0012
+        ],
+        [
+          1.53,
+          1.29,
+          1.89
+        ]
+      ],
+      "duration_lgbm": [
+        [
+          0.0008,
+          0.0006,
+          0.001
+        ],
+        [
+          1.18,
+          1.14,
+          1.24
+        ]
+      ],
+      "max_abs_control": 0.0002451693404627586
+    },
+    "aqualab_nonproduction_sessions": {
+      "aqualab-202605": 9,
+      "aqualab-202606": 11,
+      "aqualab-202608": 13
+    },
+    "aqualab_cohort_nonproduction_units": {
+      "aqualab-202605": {
+        "120|develop|6": 9
+      },
+      "aqualab-202606": {},
+      "aqualab-202608": {}
+    }
+  },
+  "revision4": {
+    "jowilder_unknown_timing_causes": {
+      "unknown|no_outcome|supported": 47,
+      "unknown|no_checkpoint|unknown": 178,
+      "supported|located|unknown": 1
+    },
+    "protocol_sha256": "031b96beab58e8622a57e05207d8210f610d1d1f0625d155792da325dc061108",
+    "may_cohort": {
+      "episodes": 13436,
+      "sessions": 2837
+    },
+    "may_excluded": {
+      "all": 9,
+      "by_branch_set": {
+        "develop": 9
+      },
+      "evaluated": 3,
+      "evaluated_units": 9,
+      "evaluated_old_units": 9,
+      "evaluated_restored_units": 0
+    },
+    "may_rejection_difference": {
+      "point": 0.026410097017225076,
+      "percentile95": [
+        -0.03510999793941229,
+        0.07826758724311597
+      ],
+      "valid_draws": 2000
+    },
+    "empty_branch_only_difference": {
+      "point": 0.026361334625884816,
+      "percentile95": [
+        -0.03425399505137694,
+        0.07914055476985292
+      ],
+      "valid_draws": 2000
+    },
+    "split_history_check": {
+      "202606": {
+        "dependent_sessions": 11,
+        "dependent_sessions_nonproduction": 11,
+        "units_admitted_under_alternative_rule": 0
+      },
+      "202608": {
+        "dependent_sessions": 5,
+        "dependent_sessions_nonproduction": 5,
+        "units_admitted_under_alternative_rule": 0
+      }
+    },
+    "june_august_unchanged": true
+  },
+  "jowilder_witness": {
+    "replay": {
+      "unit_id": "427f09480d1ef9a506bb662169a6b70caeb055fa3d937e740ceaf8a8087a005f:10",
+      "role": "illustrative_disagreement",
+      "conditional_reference": {
+        "target_agreement": "violated",
+        "pre_outcome_timing": {
+          "prefix": "supported",
+          "checkpoint": "supported",
+          "capped_checkpoint": "supported"
+        },
+        "deployment_version": "unknown"
+      },
+      "candidate_answer": "tunic.entry_teddytaken",
+      "accepted_answers": [
+        "tunic.entry_teddytaken"
+      ],
+      "candidate_score": 1,
+      "append_feedback_score": 0,
+      "source_script": "jowilder-b4d2be9-chap2-teddy-wildcard.meta",
+      "witnesses": [
+        {
+          "position": 3,
+          "index": 3,
+          "event": "CUSTOM.0",
+          "command_type": null,
+          "command": null,
+          "interacted": null,
+          "checkpoint": "chap2_finale_c",
+          "level": "12"
+        },
+        {
+          "position": 173,
+          "index": 173,
+          "event": "CUSTOM.20",
+          "command_type": 2,
+          "command": "tunic.entry_theodora",
+          "interacted": "tunic.entry_theodora",
+          "checkpoint": "chap2_finale",
+          "level": "12"
+        },
+        {
+          "position": 174,
+          "index": 174,
+          "event": "CUSTOM.20",
+          "command_type": 2,
+          "command": "tunic.entry_teddytaken",
+          "interacted": "tunic.entry_basketballplaque",
+          "checkpoint": "chap2_teddy_finale",
+          "level": "12"
+        },
+        {
+          "position": 186,
+          "index": 186,
+          "event": "CUSTOM.11",
+          "command_type": 1,
+          "command": "tunic.capitol_1.hall.gramps.chap2_teddy_finale_0_fail",
+          "interacted": "tunic.entry_teddytaken",
+          "checkpoint": "chap2_teddy_finale",
+          "level": "12"
+        }
+      ]
+    },
+    "target": {
+      "session_key": "427f09480d1ef9a506bb662169a6b70caeb055fa3d937e740ceaf8a8087a005f",
+      "question": "10",
+      "coverage_state": "answer_observed",
+      "branch_at_trigger": "",
+      "branch_at_session_end": "",
+      "trigger_position": "174",
+      "checkpoint_position": "3",
+      "first_feedback_position": "186",
+      "y": "0",
+      "feedback_command": "tunic.capitol_1.hall.gramps.chap2_teddy_finale_0_fail",
+      "feedback_source_event": "CUSTOM.11",
+      "eligibility": "eligible",
+      "extracted_answer_count": "2",
+      "first_candidate": "1",
+      "first_append_feedback": "0",
+      "first_append_position": "186",
+      "first_companion_click": "1",
+      "branch_witness_positions": "[]",
+      "source_index_order_valid": "True",
+      "published_sequence_list_agreement": "True",
+      "published_first_candidate": "1"
+    }
+  },
+  "lakeland_witness": {
+    "episode": {
+      "unit_id": "bbb719ff1cbe20dad17261de692ab67e2b6a6ad47c0053822fd09743b52632d5:5:placement",
+      "session_key": "bbb719ff1cbe20dad17261de692ab67e2b6a6ad47c0053822fd09743b52632d5",
+      "episode": 5,
+      "start": 26,
+      "start_index": 26,
+      "requested_buy": 1,
+      "selection_flag": 1,
+      "selection_cost": 1000,
+      "selection_money": 2150,
+      "first_buy_position": 59,
+      "first_buy_index": 59,
+      "first_buy_type": 1,
+      "first_buy_type_mismatch": false,
+      "label": 0,
+      "buys": [
+        {
+          "position": 59,
+          "index": 59,
+          "buy": 1,
+          "flag": 0
+        },
+        {
+          "position": 61,
+          "index": 61,
+          "buy": 1,
+          "flag": 1
+        }
+      ],
+      "rejected_then_valid": true,
+      "features": [
+        1.6094379124341003,
+        0.6931471805599453,
+        0.0,
+        1.791759469228055,
+        1.3862943611198906,
+        0.0,
+        0.0,
+        2.70805020110221,
+        3.332204510175204,
+        0.0,
+        -1
+      ],
+      "close_reason": "selectbuy",
+      "close_position": 63,
+      "split_excluded": false,
+      "selection_flag_differs_from_placement": true
+    },
+    "units": {
+      "affordability": {
+        "unit": {
+          "unit_id": "bbb719ff1cbe20dad17261de692ab67e2b6a6ad47c0053822fd09743b52632d5:5:affordability",
+          "target_id": "affordability:1",
+          "window": "prefix",
+          "label": 1,
+          "cutoff": 26,
+          "feature_latest_available": 25,
+          "feature_trace_complete": true,
+          "outcome_position": 26,
+          "intended_pre_outcome": true,
+          "candidate_label": 1,
+          "reference_label": 1,
+          "target_evidence": [
+            "logging.js buy_data: success = curr_money >= cost; historical logger version 20"
+          ],
+          "outcome_scan_complete": true,
+          "source_target_id": "affordability:1",
+          "mapping_evidence": [
+            "historical logger purchase ID; task-specific success interpretation"
+          ],
+          "eligible_at_boundary": true,
+          "reference_eligibility": true,
+          "eligibility_positions": [],
+          "eligibility_evidence": [
+            "every recorded selectbuy is an analysis trigger; event kind is routing metadata"
+          ],
+          "deployed_revision": null,
+          "reference_revision": "f5cafbf06d4c371f67620d9f20ef70170a15dc74",
+          "version_evidence": []
+        },
+        "states": {
+          "schema": "supported",
+          "feature_availability": "supported",
+          "pre_outcome_timing": "supported",
+          "target_agreement": "supported",
+          "missingness": "supported",
+          "task_mapping": "supported",
+          "online_eligibility": "supported",
+          "deployment_version": "unknown"
+        }
+      },
+      "placement": {
+        "unit": {
+          "unit_id": "bbb719ff1cbe20dad17261de692ab67e2b6a6ad47c0053822fd09743b52632d5:5:placement",
+          "target_id": "placement:1",
+          "window": "prefix",
+          "label": 0,
+          "cutoff": 27,
+          "feature_latest_available": 26,
+          "feature_trace_complete": true,
+          "outcome_position": 59,
+          "intended_pre_outcome": true,
+          "candidate_label": null,
+          "reference_label": null,
+          "target_evidence": [
+            "buy.success is placement_valid; no independent full-board replay"
+          ],
+          "outcome_scan_complete": true,
+          "source_target_id": "placement:1",
+          "mapping_evidence": [
+            "historical logger purchase ID; task-specific success interpretation"
+          ],
+          "eligible_at_boundary": true,
+          "reference_eligibility": true,
+          "eligibility_positions": [
+            26
+          ],
+          "eligibility_evidence": [
+            "selection event precedes the exclusive post-selection cutoff"
+          ],
+          "deployed_revision": null,
+          "reference_revision": "f5cafbf06d4c371f67620d9f20ef70170a15dc74",
+          "version_evidence": []
+        },
+        "states": {
+          "schema": "supported",
+          "feature_availability": "supported",
+          "pre_outcome_timing": "supported",
+          "target_agreement": "unknown",
+          "missingness": "supported",
+          "task_mapping": "supported",
+          "online_eligibility": "supported",
+          "deployment_version": "unknown"
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "build/transfer-validation/jowilder/202402/targets.csv": "f1ed7f8bb0153a99cf3e5f1ffe20a738b9f499ea47a894d08705fb416551c18d",
+    "build/transfer-validation/jowilder/prediction/primary-predictions.csv": "4028f5f15ae69a65853e1b27454bdfccd85525313b4d534be2e2537fda81a860",
+    "build/transfer-validation/jowilder/prediction/results.json": "5fdfdf11214423a737cf4422235b8033f768423b6b677b00dc88692c333006ea",
+    "build/transfer-validation/jowilder/202402/reference-replay.json": "a541414e3b4f57e3e8b341e3e16d0256f4b9fe2560962f6d907925ac4cdb9b14",
+    "cache/jowilder-b4d2be9-chap2-teddy-wildcard.meta": "3616e91cb831cc80d43449b8f0269ce194b3a2c5949525141d526506ae8625e0",
+    "build/transfer-validation/jowilder/202402/contract-records.jsonl": "2f71158fcf05851cef6661f3b6c1bc51375d2b06d1549382c3f964c378835554",
+    "build/transfer-validation/jowilder/prediction/bootstrap-scores.npz": "5387f6f7976bfeed1baa9418494413a1a1f0b307ded89e830f54a366c0d4edd8",
+    "build/third-game/202601/examples.json": "c3eb717f761d309b29f6076b8fe2097f9aa5eb566555492fd279e37b824b94a0",
+    "build/third-game/202601/units.jsonl": "2fea9e8b8f85923e22d58ba5754dfbb571f6fa2e7d13aa3d366dc81282418137",
+    "cache/lakeland-logging-f5cafbf.js": "407214d7b742625e395e69d90c89b1c4bf8599b767d64d94828d49348c268a02",
+    "cache/lakeland-board-f5cafbf.js": "11f729432fd43f5774581d925a00e31c86ae167532b94b6bbf5035eb18d43d5e",
+    "build/dedup-validation/exact/202608/contract-records.jsonl": "a238b73d0a07af0ce6fceab9fbf40793efdf4417e2653e292ae6ecef8007a457",
+    "build/dedup-validation/production-branch/202605.json": "8bac0f06f221b944a213abc25ff12a4e3655a397d38075c6c9fc6a3d09ae3ecb",
+    "build/dedup-validation/production-branch/202606.json": "1657078ebdb46af29adcbf9790eba3773ac1cccae46e809946716eef88edbb79",
+    "build/dedup-validation/comparison-202608.json": "b6b67c67c5b18dc864b8f4e0709aa868ddfc682efa2bcfef7afd8c6cb7571609",
+    "source/protocol-aqualab-branch-exclusion.json": "031b96beab58e8622a57e05207d8210f610d1d1f0625d155792da325dc061108",
+    "build/dedup-validation/production-branch/202608.json": "97c196d0d7e719d7711a449b7707e4fe700d5c18b7adda6e927760ff67ea7b39",
+    "build/dedup-validation/comparison-202606.json": "80ea12ec6405e14e64af4098b1a637fb98e06b9d967c0c2cd24b870d2bc6f370",
+    "build/dedup-validation/production-branch/split-dependence.json": "50f18b8271e8c32e8d8554fd1b83b0d47da161c86ff0ac7b787bd16902136a79",
+    "build/publication/figure-data.json": "47fa962f20d9b3f6619bbc8191a57c6da28b5421de48701a83f32fbca6ec1223",
+    "build/third-game/202508/audit.json": "d012176d1fc0c4fe5f37496dfbdf2906f8e5bc9f367b63ef8bc8e034af8f54e4",
+    "build/third-game/202601/audit.json": "7032e3ab607d065d0fc650c5316ddc1cad5fee126e071ffb4cd9d9b7ef996c5a",
+    "build/kaggle-window-audit/results.json": "f0ce69ead40250f4af476958ae18774140f94a959298e7312f3365960e90159a",
+    "source/protocol-kaggle-window-audit.json": "d5fc9046d9480478336b1f3d9ee35bba8ec107dcfadd37d05d547030795cb956",
+    "build/kaggle-window-audit/event-types.txt": "fdf65846e3468d23fa0c1de2ab74b0e7b7ac85eac79da7ed381a999a8d376af1",
+    "build/version-fields/version-evidence.json": "e0f66d8262cda1556489903bfdd9bdcdf7bfd29d0713c64e29d0a6a702c9e7a4",
+    "build/transfer-validation/jowilder/prediction/window-cross-scoring.json": "ded81774b433a68a02546e5ba185b2fa332a7c0b6b6f6e982b967572656d1955",
+    "source/protocol-level4-cross-scoring.json": "950bcdc2b7306df6bec1aa8b83c8a474a4a9be4b60731c55ad341bd411b0aff9"
+  },
+  "level4_cross_scoring": {
+    "lightgbm": {
+      "total": [
+        0.0347,
+        0.0321,
+        0.0372
+      ],
+      "test_window_ck_model": [
+        0.0752,
+        0.0692,
+        0.081
+      ],
+      "refitting_cap_windows": [
+        -0.0405,
+        -0.0449,
+        -0.0361
+      ],
+      "test_window_cap_model": [
+        0.0005,
+        -0.0018,
+        0.0027
+      ],
+      "refitting_ck_windows": [
+        0.0342,
+        0.0312,
+        0.0371
+      ]
+    },
+    "logistic_regression": {
+      "total": [
+        0.0077,
+        0.007,
+        0.0084
+      ],
+      "test_window_ck_model": [
+        0.4255,
+        0.4132,
+        0.4376
+      ],
+      "refitting_cap_windows": [
+        -0.4178,
+        -0.4302,
+        -0.4052
+      ],
+      "test_window_cap_model": [
+        -0.0245,
+        -0.0282,
+        -0.0206
+      ],
+      "refitting_ck_windows": [
+        0.0322,
+        0.0281,
+        0.0361
+      ]
+    }
+  }
+}

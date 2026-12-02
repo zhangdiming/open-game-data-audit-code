@@ -1,0 +1,261 @@
+{
+  "202301": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230101_to_20230131_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230101_to_20230131_0c95f97_events.zip",
+    "bytes": 336099,
+    "sha256": "e2d986b5a8b7fcb99bbf47006b1eb1e215c7a99d4e97a9241f07942d7d33463f",
+    "exporter": "0c95f97"
+  },
+  "202302": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230201_to_20230228_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230201_to_20230228_0c95f97_events.zip",
+    "bytes": 234344,
+    "sha256": "334587c4d8042fd5c9588e12c4f8e942a24890254ef43efb98fa004b324a1e7b",
+    "exporter": "0c95f97"
+  },
+  "202303": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230301_to_20230331_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230301_to_20230331_0c95f97_events.zip",
+    "bytes": 991780,
+    "sha256": "1abc7e823703297a1644da47f3e9d7e57a61886f27204b771c082b34ddf3ecb8",
+    "exporter": "0c95f97"
+  },
+  "202304": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230401_to_20230430_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230401_to_20230430_0c95f97_events.zip",
+    "bytes": 591205,
+    "sha256": "076c47680e5e4cbcd49a0872253579a1f37ca54ccc762b1a553652341cd94ad9",
+    "exporter": "0c95f97"
+  },
+  "202305": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230501_to_20230531_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230501_to_20230531_0c95f97_events.zip",
+    "bytes": 371254,
+    "sha256": "d2300722bbd278768e710edb8410bffd054aa7359c2449cd6d870767505fef58",
+    "exporter": "0c95f97"
+  },
+  "202306": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230601_to_20230630_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230601_to_20230630_0c95f97_events.zip",
+    "bytes": 662470,
+    "sha256": "f00cb1e94586ec93405f4ef807bfbf5f50b7a15bec66eab190e5e7f2d4c2b827",
+    "exporter": "0c95f97"
+  },
+  "202307": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230701_to_20230731_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230701_to_20230731_0c95f97_events.zip",
+    "bytes": 1167259,
+    "sha256": "82634524d8f2957f4fecc80ddf06b87c53755d98daa4de3af85b19b97b067c0f",
+    "exporter": "0c95f97"
+  },
+  "202308": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230801_to_20230831_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230801_to_20230831_0c95f97_events.zip",
+    "bytes": 156408,
+    "sha256": "5b6a1b52863b18b5e4145856f47249e6b7ae26f671493c14af4ddaebc2b3d945",
+    "exporter": "0c95f97"
+  },
+  "202309": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20230901_to_20230930_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20230901_to_20230930_0c95f97_events.zip",
+    "bytes": 3845559,
+    "sha256": "633e0ff1aa3854c44b42e6fb2141118ee8f8e167b29092dd0481349bc4946394",
+    "exporter": "0c95f97"
+  },
+  "202310": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20231001_to_20231031_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20231001_to_20231031_0c95f97_events.zip",
+    "bytes": 612531,
+    "sha256": "f78fcbffb4fec96bdd9e5c70d511f1c7ded865fe3e22fc8b31c1641db82e5d7b",
+    "exporter": "0c95f97"
+  },
+  "202311": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20231101_to_20231130_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20231101_to_20231130_0c95f97_events.zip",
+    "bytes": 396369,
+    "sha256": "536cfab37c8710f83b7b0c3d8935df7dbf3226977a8641db2b2e314e8ef7a614",
+    "exporter": "0c95f97"
+  },
+  "202312": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20231201_to_20231231_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20231201_to_20231231_0c95f97_events.zip",
+    "bytes": 323303,
+    "sha256": "cef254501ed60463afbf1e1da12aa09d4837742b9fc8d56b1efaead8b0252921",
+    "exporter": "0c95f97"
+  },
+  "202401": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240101_to_20240131_0c95f97_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240101_to_20240131_0c95f97_events.zip",
+    "bytes": 360094,
+    "sha256": "99c4b6122231e476a7708d71c807235ea1e1f191dec4b9e60b57993e354f8bfa",
+    "exporter": "0c95f97"
+  },
+  "202402": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240201_to_20240229_e74c4cb_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240201_to_20240229_e74c4cb_events.zip",
+    "bytes": 466945,
+    "sha256": "17784178ab83f4067fe26a9b2dc6a36e23a3e99c5fcf521e97cb4a62bc60e0e7",
+    "exporter": "e74c4cb"
+  },
+  "202403": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240301_to_20240331_563f218_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240301_to_20240331_563f218_events.zip",
+    "bytes": 127561,
+    "sha256": "c6bbb5bd544d0a4fa1106555eccd41ea1889a0c17e8bc63c8c2bb4d537e6445c",
+    "exporter": "563f218"
+  },
+  "202404": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240401_to_20240430_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240401_to_20240430_808b757_events.zip",
+    "bytes": 83680,
+    "sha256": "ec1e7af660cfd9f57a066d0dff19cc7bb23bce08bd4185efdd1b07187ff1a42b",
+    "exporter": "808b757"
+  },
+  "202405": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240501_to_20240531_7508479_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240501_to_20240531_7508479_events.zip",
+    "bytes": 525657,
+    "sha256": "d1ebdff99a144d7c59873216554532278f70d0764dce5154c55ef2bac8ed0c11",
+    "exporter": "7508479"
+  },
+  "202406": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240601_to_20240630_0061987_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240601_to_20240630_0061987_events.zip",
+    "bytes": 231746,
+    "sha256": "c7e46101da3bfaabd8be489e779d3a90e0f6fbd16432685b0d477bdd22b74087",
+    "exporter": "0061987"
+  },
+  "202407": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240701_to_20240731_77b183d_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240701_to_20240731_77b183d_events.zip",
+    "bytes": 1549375,
+    "sha256": "4030155fa31fae7b472bcdbb60d6dd83bd5e2c7174edf13624e4378bbec931b0",
+    "exporter": "77b183d"
+  },
+  "202408": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240801_to_20240831_c5b28a9_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240801_to_20240831_c5b28a9_events.zip",
+    "bytes": 1186942,
+    "sha256": "b078a31f52867d7aee97e8598c6b991f801b7672693b4bb515bfd12931307a39",
+    "exporter": "c5b28a9"
+  },
+  "202409": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20240901_to_20240930_9866d7e_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20240901_to_20240930_9866d7e_events.zip",
+    "bytes": 1461788,
+    "sha256": "1715be95322aea9a63b310703a0c80f68503cc68946cc61b7bc36a9de3f69058",
+    "exporter": "9866d7e"
+  },
+  "202410": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20241001_to_20241031_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20241001_to_20241031_808b757_events.zip",
+    "bytes": 656984,
+    "sha256": "3ec2ced8358493f120abbb9e6c61fd3c6662e0c7f4e09245df9b129b5103814b",
+    "exporter": "808b757"
+  },
+  "202411": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20241101_to_20241130_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20241101_to_20241130_808b757_events.zip",
+    "bytes": 24491,
+    "sha256": "25b34a7f18999668e443320003ea5b86eef00a9899f3d18c0fc3bec241f1eb76",
+    "exporter": "808b757"
+  },
+  "202412": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20241201_to_20241231_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20241201_to_20241231_808b757_events.zip",
+    "bytes": 36965,
+    "sha256": "851d2c92d809ceecf3ef6474c25a9fe44d8f613c210d2500e36918304d421ade",
+    "exporter": "808b757"
+  },
+  "202501": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250101_to_20250131_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250101_to_20250131_808b757_events.zip",
+    "bytes": 249258,
+    "sha256": "50cebfa4f69de92f9369373cd9be84afc50f9e849fb6347d0c238181b7d67bb3",
+    "exporter": "808b757"
+  },
+  "202502": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250201_to_20250228_808b757_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250201_to_20250228_808b757_events.zip",
+    "bytes": 3830,
+    "sha256": "602c5fb3aed27e2de07aaa6d7d795a79daa7a00d504bd0f1b596a7fc2da42189",
+    "exporter": "808b757"
+  },
+  "202503": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250301_to_20250331_ec2f5ad_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250301_to_20250331_ec2f5ad_events.zip",
+    "bytes": 212838,
+    "sha256": "69ba12b04e4b2e1899eb4a5197982cb9cc2883b2dc2c37bf81b962450309ce5b",
+    "exporter": "ec2f5ad"
+  },
+  "202506": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250601_to_20250630_e707d11_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250601_to_20250630_e707d11_events.zip",
+    "bytes": 24230,
+    "sha256": "abd3193e93475ccbb23ec5656e5b153f55c8d80df5db50036dac1232c9b5c85b",
+    "exporter": "e707d11"
+  },
+  "202508": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250801_to_20250831_87da683_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250801_to_20250831_87da683_events.zip",
+    "bytes": 3816,
+    "sha256": "0cac4fdabf48d344794da440bdcdc101e90c129522305d8d45489610ad543fa3",
+    "exporter": "87da683"
+  },
+  "202509": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20250901_to_20250930_40438d1_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20250901_to_20250930_40438d1_events.zip",
+    "bytes": 849074,
+    "sha256": "6fe060ef358de5e0fdaedba6466dbc99b97e5ce3b8dc41fa15dc8f87a847fbb1",
+    "exporter": "40438d1"
+  },
+  "202601": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260101_to_20260131_c8d103c_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260101_to_20260131_c8d103c_events.zip",
+    "bytes": 79766,
+    "sha256": "90ca70f737249188e65fd90e388fe2e596a166885010b25283f14b575d6e820c",
+    "exporter": "c8d103c"
+  },
+  "202602": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260201_to_20260228_c8d103c_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260201_to_20260228_c8d103c_events.zip",
+    "bytes": 44539,
+    "sha256": "f64c8aea90823aaad0fb59a7dff13c8ecc8e897437adeefa338fd01b16c89bdc",
+    "exporter": "c8d103c"
+  },
+  "202603": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260301_to_20260331_05a0edd_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260301_to_20260331_05a0edd_events.zip",
+    "bytes": 60042,
+    "sha256": "5ba88191c441b0976b75a9cb948278f9620498dd2d884c608d865fbc15625e8c",
+    "exporter": "05a0edd"
+  },
+  "202604": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260401_to_20260430_c82c4a3_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260401_to_20260430_c82c4a3_events.zip",
+    "bytes": 33822,
+    "sha256": "0965bfa4c3cc328a03c0848f1e3d914688eddc33445f359ca3365de5314df965",
+    "exporter": "c82c4a3"
+  },
+  "202605": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260501_to_20260531_de8e9c5_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260501_to_20260531_de8e9c5_events.zip",
+    "bytes": 102460,
+    "sha256": "68dc441eb08971ab366fb8fbce58d5c0c63ea05e0d3322639c3dcd8a45a2cbee",
+    "exporter": "de8e9c5"
+  },
+  "202606": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260601_to_20260630_0cf0d57_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260601_to_20260630_0cf0d57_events.zip",
+    "bytes": 104960,
+    "sha256": "1b10769c98bd5d5ef4413e5145a136a49ecd5249836d0725ca1e0789485a9d90",
+    "exporter": "0cf0d57"
+  },
+  "202608": {
+    "url": "https://opengamedata.fielddaylab.wisc.edu/data/SHADOWSPECT/SHADOWSPECT_20260801_to_20260831_0cf0d57_events.zip",
+    "file": "cache/shadowspect-logs/SHADOWSPECT_20260801_to_20260831_0cf0d57_events.zip",
+    "bytes": 174451,
+    "sha256": "cfa9309c5179293f69126e5a2403cd07bb4147e5830900f7436d770df3c208d6",
+    "exporter": "0cf0d57"
+  }
+}
